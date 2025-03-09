@@ -24,6 +24,8 @@ Farfetch'd overworld sprite: Rangi
 Kanto badges: DarioEMeloD
 
 # Pokémon Battle Sprites
+Note: Some Pokemon listed below are not implemented in the current version of the game. This list is to give credit for all sprites included in the repo.
+
 | Name | Front | Back |
 | :-------- | :------- | :------- |
 | Bulbasaur                  | Game Freak                       | Game Freak |
@@ -190,20 +192,20 @@ Kanto badges: DarioEMeloD
 | Dragonite                  | Game Freak                       | Game Freak |
 | Mewtwo                     | Game Freak                       | Game Freak |
 | Mew                        | JaceDeane, LouLilie              | Game Freak |
-| Beta fire bear evo         | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato |
+| Beta fire bear evo         | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
 | Beta Tangela pre-evo       | Game Freak |                      Game Freak |
 | Beta Marill evo            | Game Freak |                      Game Freak |
-| Beta fish                  | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato |
+| Beta fish                  | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
 | Beta shark                 | Pokets3 |                         marcstuts0842 |
 | Beta Meowth pre-evo        | Game Freak |                      Game Freak |
-| Beta bell cat 1            | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato |
-| Beta bell cat 2            | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato |
-| Beta electric tiger 1      | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato |
-| Beta electric tiger 2      | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato |
+| Beta bell cat 1            | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta bell cat 2            | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta electric tiger 1      | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta electric tiger 2      | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
 | Beta Farfetch'd evo        | Menyu, Pia Carrot |               Game Freak |
-| Beta doll                  | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato |
-| Beta panda                 | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato |
-| Beta ice wolf 1            | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato |
+| Beta doll                  | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta panda                 | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta ice wolf 1            | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
 | Beta ice wolf 2            | marcstuts0842 |                   marcstuts0842 |
 | Chikorita                  | Game Freak                      | Game Freak |
 | Bayleef                    | Game Freak                      | Game Freak |
@@ -231,3 +233,620 @@ Kanto badges: DarioEMeloD
 | Igglybuff                  | Matdemo159                      | Game Freak |
 | Togepi                     | Game Freak                      | Game Freak |
 | Togetic                    | Game Freak                      | Game Freak |
+| Natu                       | Game Freak                      | Game Freak |
+| Xatu                       | Game Freak                      | Game Freak |
+| Mareep                     | Game Freak                      | Game Freak |
+| Flaaffy                    | Game Freak                      | Game Freak |
+| Ampharos                   | Game Freak                      | Game Freak |
+| Bellossom                  | Game Freak                      | Game Freak |
+| Marill                     | Game Freak                      | Game Freak |
+| Beta Marill                | Game Freak                      | Game Freak |
+| Azumarill                  | Game Freak                      | Game Freak |
+| Sudowoodo                  | Game Freak                      | Game Freak |
+| Hoppip                     | Game Freak                      | Game Freak |
+| Beta Hoppip                | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Skiploom                   | Game Freak                       | Game Freak |
+| Beta Skiploom              | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Jumpluff                   | Game Freak                      | Game Freak |
+| Beta Jumpluff              | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Sunkern                    | Game Freak                      | Game Freak |
+| Sunflora                   | Game Freak                      | Game Freak |
+| Yanma                      | Game Freak                      | Game Freak |
+| Wooper (Johtonian)         | Game Freak                      | Game Freak |
+| Wooper (Paldean)           | Pokets3                         | AshnixsLaw |
+| Quagsire                   | Game Freak                      | Game Freak |
+| Espeon                     | Game Freak                      | Game Freak |
+| Umbreon                    | Game Freak                      | Game Freak |
+| Murkrow                    | Game Freak                      | Game Freak |
+| Slowking (Johtonian)       | Game Freak                      | Game Freak |
+| Slowking (Galarian)        | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) |
+| Misdreavus                 | Game Freak                      | Game Freak |
+| Unown                      | Game Freak                      | Game Freak |
+| Wobbuffet                  | Game Freak                      | Game Freak |
+| Girafarig                  | Game Freak                      | Game Freak |
+| Pineco                     | Game Freak                      | Game Freak |
+| Forretress                 | Game Freak                      | Game Freak |
+| Dunsparce                  | Game Freak                      | Game Freak |
+| Gligar                     | Game Freak                      | Game Freak |
+| Steelix                    | Game Freak                      | Game Freak |
+| Snubbull                   | Game Freak                      | Game Freak |
+| Granbull                   | Game Freak                      | Game Freak |
+| Qwilfish (Johtonian)       | Game Freak                      | Game Freak |
+| Qwilfish (Hisuian)         | utytft                          | utytft     |
+| Scizor                     | Game Freak                      | Game Freak |
+| Shuckle                    | Game Freak                      | Game Freak |
+| Heracross                  | Game Freak                      | Game Freak |
+| Sneasel (Johtonian)        | Game Freak                      | Game Freak |
+| Teddiursa                  | Game Freak                      | Game Freak |
+| Beta Teddiursa             | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Ursaring                   | Game Freak                      | Game Freak |
+| Slugma                     | Game Freak                      | Game Freak |
+| Magcargo                   | Game Freak                      | Game Freak |
+| Swinub                     | Game Freak                      | Game Freak |
+| Piloswine                  | Game Freak                      | Game Freak |
+| Corsola (Johtonian)        | Game Freak                      | Game Freak |
+| Corsola (Galarian)         | utytft                          | utytft     |
+| Remoraid                   | Game Freak                      | Game Freak |
+| Octillery                  | Game Freak                      | Game Freak |
+| Beta Octillery             | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Delibird                   | Game Freak                      | Game Freak |
+| Mantine                    | Game Freak                      | Game Freak |
+| Skarmory                   | Game Freak                      | Game Freak |
+| Houndour                   | Game Freak                      | Game Freak |
+| Houndoom                   | Game Freak                      | Game Freak |
+| Kingdra                    | Game Freak                      | Game Freak |
+| Phanpy                     | Game Freak                      | Game Freak |
+| Donphan                    | Game Freak                      | Game Freak |
+| Porygon2                   | Game Freak                      | Game Freak |
+| Stantler                   | Game Freak                      | Game Freak |
+| Smeargle                   | BynineB                         | Game Freak |
+| Elekid                     | Game Freak                      | Game Freak |
+| Magby                      | Game Freak                      | Game Freak |
+| Miltank                    | Game Freak                      | Game Freak |
+| Blissey                    | Game Freak                      | Game Freak |
+| Raikou                     | Game Freak                      | Game Freak |
+| Entei                      | Game Freak                      | Game Freak |
+| Suicune                    | Game Freak                      | Game Freak |
+| Larvitar                   | Game Freak                      | Game Freak |
+| Pupitar                    | Game Freak                      | Game Freak |
+| Tyranitar                  | Game Freak                      | Game Freak |
+| Lugia                      | Game Freak                      | Game Freak |
+| Ho-oh                      | Game Freak                      | Game Freak |
+| Celebi                     | Game Freak                      | Game Freak |
+| Treecko                    | Blue Emerald                    | bloodless |
+| Grovyle                    | Blue Emerald                    | bloodless |
+| Sceptile                   | Blue Emerald                    | bloodless |
+| Torchic                    | Blue Emerald                    | bloodless |
+| Combusken                  | Blue Emerald                    | bloodless |
+| Blaziken                   | Blue Emerald                    | bloodless |
+| Mudkip                     | Blue Emerald                    | bloodless |
+| Marshtomp                  | Blue Emerald                    | bloodless |
+| Swampert                   | Blue Emerald                    | bloodless |
+| Poochyena                  | Blue Emerald                    | bloodless |
+| Mightyena                  | Blue Emerald                    | bloodless |
+| Zigzagoon (Hoennian)       | Blue Emerald                    | bloodless |
+| Zigzagoon (Galarian)       | EeVeeEe1999                     | bloodless |
+| Linoone (Hoennian)         | Blue Emerald                    | bloodless |
+| Linoone (Galarian)         | EeVeeEe1999                     | bloodless |
+| Lotad                      | COMBOY                          | COMBOY    |
+| Lombre                     | Blue Emerald                    | bloodless |
+| Ludicolo                   | Blue Emerald                    | bloodless |
+| Seedot                     | Blue Emerald                    | bloodless |
+| Nuzleaf                    | Blue Emerald, COMBOY            | bloodless |
+| Shiftry                    | Blue Emerald                    | COMBOY    |
+| Taillow                    | Blue Emerald                    | bloodless |
+| Swellow                    | Blue Emerald                    | bloodless |
+| Wingull                    | Blue Emerald                    | bloodless |
+| Pelipper                   | Blue Emerald                    | bloodless |
+| Ralts                      | Blue Emerald                    | bloodless |
+| Kirlia                     | Blue Emerald                    | bloodless |
+| Gardevoir                  | COMBOY                          | bloodless |
+| Surskit                    | Blue Emerald                    | bloodless |
+| Masquerain                 | Blue Emerald                    | bloodless |
+| Shroomish                  | Blue Emerald                    | bloodless |
+| Breloom                    | Blue Emerald                    | bloodless |
+| Whismur                    | Blue Emerald                    | bloodless |
+| Loudred                    | Blue Emerald                    | bloodless |
+| Exploud                    | Blue Emerald                    | bloodless |
+| Makuhita                   | Blue Emerald                    | bloodless |
+| Hariyama                   | Blue Emerald                    | bloodless |
+| Azurill                    | Blue Emerald                    | bloodless |
+| Nosepass                   | Blue Emerald                    | bloodless |
+| Skitty                     | Blue Emerald                    | COMBOY    |
+| Delcatty                   | COMBOY                          | bloodless |
+| Sableye                    | Blue Emerald                    | bloodless |
+| Mawile                     | Blue Emerald                    | COMBOY    |
+| Aron                       | Blue Emerald                    | bloodless |
+| Lairon                     | Blue Emerald                    | bloodless |
+| Aggron                     | Blue Emerald                    | bloodless |
+| Meditite                   | Blue Emerald                    | bloodless |
+| Medicham                   | Blue Emerald                    | bloodless |
+| Electrike                  | Blue Emerald                    | bloodless |
+| Manectric                  | Blue Emerald                    | bloodless |
+| Plusle                     | COMBOY                          | Game Freak |
+| Minun                      | COMBOY                          | Game Freak |
+| Roselia                    | Blue Emerald                    | bloodless |
+| Gulpin                     | Blue Emerald                    | COMBOY    |
+| Swalot                     | Blue Emerald                    | bloodless |
+| Carvanha                   | Blue Emerald                    | bloodless |
+| Sharpedo                   | Blue Emerald                    | bloodless |
+| Wailmer                    | Blue Emerald                    | bloodless |
+| Wailord                    | Blue Emerald                    | bloodless |
+| Numel                      | Blue Emerald                    | bloodless |
+| Camerupt                   | COMBOY                          | COMBOY    |
+| Torkoal                    | Blue Emerald                    | bloodless |
+| Spoink                     | Blue Emerald                    | bloodless |
+| Grumpig                    | Blue Emerald                    | bloodless |
+| Trapinch                   | Blue Emerald                    | bloodless |
+| Vibrava                    | Blue Emerald                    | bloodless |
+| Flygon                     | Blue Emerald                    | bloodless |
+| Cacnea                     | Blue Emerald                    | bloodless |
+| Cacturne                   | Blue Emerald                    | bloodless |
+| Swablu                     | Blue Emerald                    | bloodless |
+| Altaria                    | Blue Emerald                    | bloodless |
+| Zangoose                   | Blue Emerald                    | bloodless |
+| Seviper                    | Blue Emerald                    | bloodless |
+| Lunatone                   | Blue Emerald                    | bloodless |
+| Solrock                    | Blue Emerald                    | bloodless |
+| Barboach                   | Blue Emerald                    | bloodless |
+| Whiscash                   | Blue Emerald                    | bloodless |
+| Corphish                   | Blue Emerald                    | bloodless |
+| Crawdaunt                  | Blue Emerald                    | bloodless |
+| Baltoy                     | Blue Emerald                    | bloodless |
+| Claydol                    | Blue Emerald                    | bloodless |
+| Lileep                     | Blue Emerald                    | bloodless |
+| Cradily                    | Blue Emerald                    | bloodless |
+| Anorith                    | Blue Emerald                    | bloodless |
+| Armaldo                    | Blue Emerald                    | bloodless |
+| Feebas                     | lakeofdance                     | lakeofdance |
+| Milotic                    | Blue Emerald                    | bloodless |
+| Shuppet                    | Blue Emerald                    | bloodless |
+| Banette                    | Blue Emerald                    | bloodless |
+| Duskull                    | Game Freak                      | bloodless |
+| Dusclops                   | Blue Emerald                    | bloodless |
+| Tropius                    | Blue Emerald                    | bloodless |
+| Chimecho                   | Blue Emerald                    | bloodless |
+| Absol                      | Bummer                          | COMBOY    |
+| Wynaut                     | Blue Emerald                    | bloodless |
+| Snorunt                    | Blue Emerald                    | bloodless |
+| Glalie                     | Blue Emerald                    | bloodless |
+| Spheal                     | Matdemo159                      | bloodless |
+| Sealeo                     | Blue Emerald                    | bloodless |
+| Walrein                    | COMBOY                          | bloodless |
+| Clamperl                   | Blue Emerald                    | bloodless |
+| Huntail                    | COMBOY                          | COMBOY    |
+| Gorebyss                   | Blue Emerald                    | bloodless |
+| Relicanth                  | Blue Emerald                    | bloodless |
+| Luvdisc                    | COMBOY                          | COMBOY    |
+| Bagon                      | Blue Emerald                    | bloodless |
+| Shelgon                    | QuilChess                       | bloodless |
+| Salamence                  | com3tiin                        | bloodless |
+| Beldum                     | COMBOY                          | COMBOY    |
+| Metang                     | COMBOY                          | COMBOY    |
+| Metagross                  | Blue Emerald                    | bloodless |
+| Regirock                   | Blue Emerald                    | bloodless |
+| Regice                     | Blue Emerald                    | bloodless |
+| Registeel                  | Blue Emerald                    | bloodless |
+| Latias                     | Blue Emerald                    | bloodless |
+| Latios                     | Blue Emerald                    | bloodless |
+| Kyogre                     | Blue Emerald                    | bloodless |
+| Groudon                    | Blue Emerald                    | bloodless |
+| Rayquaza                   | Blue Emerald                    | bloodless |
+| Jirachi                    | Blue Emerald                    | bloodless |
+| Deoxys                     | Blue Emerald                    | bloodless |
+| Turtwig                    | bloodless                       | bloodless |
+| Grotle                     | bloodless                       | bloodless |
+| Torterra                   | Bummer                          | bloodless |
+| Chimchar                   | Pokekoks                        | Pokekoks  |
+| Monferno                   | Pokekoks                        | Pokekoks  |
+| Infernape                  | Pokekoks                        | Pokekoks  |
+| Piplup                     | Game Freak                      | bloodless |
+| Prinplup                   | bloodless                       | bloodless |
+| Empoleon                   | COMBOY                          | bloodless |
+| Starly                     | COMBOY                          | bloodless |
+| Staravia                   | bloodless                       | bloodless |
+| Staraptor                  | bloodless                       | bloodless |
+| Bidoof                     | bloodless                       | bloodless |
+| Bibarel                    | COMBOY                          | bloodless |
+| Shinx                      | bloodless                       | bloodless |
+| Luxio                      | bloodless                       | bloodless |
+| Luxray                     | bloodless                       | bloodless |
+| Budew                      | bloodless                       | COMBOY    |
+| Roserade                   | bloodless                       | COMBOY    |
+| Cranidos                   | bloodless                       | bloodless |
+| Rampardos                  | bloodless                       | bloodless |
+| Shieldon                   | bloodless                       | bloodless |
+| Bastiodon                  | bloodless                       | bloodless |
+| Burmy                      | bloodless                       | bloodless |
+| Wormadam                   | bloodless                       | bloodless |
+| Mothim                     | bloodless                       | bloodless |
+| Combee                     | bloodless                       | bloodless |
+| Vespiquen                  | bloodless                       | bloodless |
+| Pachirisu                  | bloodless                       | COMBOY    |
+| Buizel                     | bloodless                       | bloodless |
+| Floatzel                   | bloodless                       | bloodless |
+| Cherubi                    | bloodless                       | bloodless |
+| Cherrim (Overcast)         | bloodless                       | COMBOY    |
+| Cherrim (Sunshine)         | bloodless                       | bloodless |
+| Shellos (West)             | bloodless                       | bloodless |
+| Shellos (East)             | COMBOY                          | bloodless, Linnie   |
+| Gastrodon (West)           | bloodless                       | bloodless           |
+| Gastrodon (East)           | COMBOY                          | COMBOY              |
+| Drifloon                   | Matdemo159                      | COMBOY              |
+| Drifblim                   | bloodless                       | COMBOY              |
+| Buneary                    | bloodless                       | bloodless           |
+| Lopunny                    | bloodless                       | bloodless           |
+| Mismagius                  | bloodless                       | bloodless           |
+| Honchkrow                  | bloodless                       | metalflygon08       |
+| Glameow                    | COMBOY                          | COMBOY              |
+| Purugly                    | bloodless                       | COMBOY              |
+| Chingling                  | bloodless                       | bloodless           |
+| Stunky                     | bloodless                       | COMBOY              |
+| Skuntank                   | bloodless                       | COMBOY              |
+| Bronzor                    | bloodless                       | bloodless           |
+| Bronzong                   | bloodless                       | bloodless           |
+| Bonsly                     | bloodless                       | COMBOY              |
+| Mime Jr.                   | Chaos Rush                      | Chaos Rush          |
+| Happiny                    | COMBOY                          | COMBOY              |
+| Chatot                     | bloodless                       | COMBOY              |
+| Spiritomb                  | bloodless                       | bloodless           |
+| Gible                      | bloodless                       | bloodless           |
+| Gabite                     | bloodless                       | bloodless           |
+| Garchomp                   | bloodless                       | bloodless           |
+| Munchlax                   | bloodless                       | bloodless           |
+| Riolu                      | bloodless                       | bloodless           |
+| Lucario                    | bloodless                       | bloodless           |
+| Hippopotas                 | bloodless                       | COMBOY              |
+| Hippowdon                  | bloodless                       | COMBOY              |
+| Skorupi                    | bloodless                       | bloodless           |
+| Drapion                    | bloodless                       | bloodless           |
+| Croagunk                   | bloodless                       | bloodless           |
+| Toxicroak                  | bloodless                       | bloodless           |
+| Carnivine                  | bloodless                       | COMBOY              |
+| Finneon                    | bloodless                       | COMBOY              |
+| Lumineon                   | bloodless                       | COMBOY              |
+| Mantyke                    | COMBOY                          | COMBOY              |
+| Snover                     | bloodless                       | bloodless           |
+| Abomasnow                  | bloodless                       | COMBOY              |
+| Weavile                    | bloodless                       | bloodless           |
+| Magnezone                  | Solo993                         | bloodless           |
+| Lickilicky                 | bloodless                       | bloodless           |
+| Rhyperior                  | SkidMarc25                      | Koolboyman          |
+| Tangrowth                  | COMBOY                          | bloodless           |
+| Electivire                 | amvz08                          | Chaos Rush          |
+| Magmortar                  | COMBOY                          | COMBOY              |
+| Togekiss                   | Kreestanala                     | COMBOY              |
+| Yanmega                    | bloodless                       | COMBOY              |
+| Leafeon                    | bloodless                       | bloodless           |
+| Glaceon                    | bloodless                       | bloodless           |
+| Gliscor                    | bloodless                       | bloodless           |
+| Mamoswine                  | Bummer                          | bloodless           |
+| Porygon-Z                  | bloodless                       | bloodless           |
+| Gallade                    | bloodless                       | bloodless           |
+| Probopass                  | Neslug                          | bloodless           |
+| Dusknoir                   | Game Freak                      | COMBOY              |
+| Froslass                   | bloodless                       | bloodless           |
+| Rotom                      | bloodless                       | COMBOY              |
+| Uxie                       | bloodless                       | Game Freak          |
+| Mesprit                    | bloodless                       | Game Freak          |
+| Azelf                      | bloodless                       | Game Freak          |
+| Dialga                     | bloodless                       | COMBOY              |
+| Palkia                     | bloodless                       | COMBOY              |
+| Regigigas                  | bloodless                       | COMBOY              |
+| Giratina                   | COMBOY                          | COMBOY              |
+| Cresselia                  | bloodless                       | bloodless           |
+| Darkrai                    | bloodless                       | COMBOY              |
+| Shaymin                    | bloodless, COMBOY               | COMBOY              |
+| Arceus                     | bloodless                       | bloodless           |
+| Snivy                      | EeVeeEe1999                     | COMBOY              |
+| Servine                    | EeVeeEe1999                     | COMBOY              |
+| Serperior                  | EeVeeEe1999                     | COMBOY              |
+| Tepig                      | Jphyper                         | COMBOY              |
+| Pignite                    | yoellistrator                   | COMBOY              |
+| Emboar                     | yoellistrator                   | COMBOY              |
+| Oshawott                   | bloodless                       | COMBOY              |
+| Dewott                     | bloodless                       | COMBOY              |
+| Samurott (Unovan)          | N-Kin                           | COMBOY              |
+| Lillipup                   | Game Freak                      | Pokekoks            |
+| Herdier                    | Pokekoks                        | Pokekoks            |
+| Stoutland                  | Pokekoks                        | Pokekoks            |
+| Purrloin                   | Pokekoks                        | Pokekoks            |
+| Liepard                    | EeVeeEe1999                     | Pokekoks            |
+| Munna                      | Pokekoks                        | Pokekoks            |
+| Musharna                   | G0LD Z!                         | G0LD Z!             |
+| Roggenrola                 | Bummer                          | COMBOY              |
+| Boldore                    | Chris2Balls                     | COMBOY              |
+| Gigalith                   | lakeofdance                     | lakeofdance         |
+| Woobat                     | Gors                            | COMBOY              |
+| Swoobat                    | ubasuteyama                     | COMBOY              |
+| Audino                     | Wisgarus                        | Wisgarus            |
+| Timburr                    | bloodless                       | COMBOY              |
+| Gurdurr                    | Nicktendo DS                    | Bummer              |
+| Conkeldurr                 | Bummer                          | Bummer              |
+| Sewaddle                   | COMBOY                          | COMBOY              |
+| Swadloon                   | COMBOY                          | COMBOY              |
+| Leavanny                   | COMBOY                          | COMBOY              |
+| Venipede                   | Bummer                          | Bummer              |
+| Whirlipede                 | Bummer                          | Bummer              |
+| Scolipede                  | Bummer                          | COMBOY              |
+| Cottonee                   | bloodless                       | COMBOY              |
+| Whimsicott                 | Bummer                          | COMBOY              |
+| Petilil                    | Jphyper                         | COMBOY              |
+| Lilligant (Unovan)         | COMBOY                          | COMBOY              |
+| Basculin                   | Neslug                          | COMBOY              |
+| Sandile                    | lakeofdance                     | COMBOY              |
+| Krokorok                   | YumeYukimenokoTsuki             | COMBOY              |
+| Krookodile                 | lakeofdance                     | lakeofdance         |
+| Darumaka (Unovan)          | Neslug                          | COMBOY              |
+| Darumaka (Galarian)        | EeVeeEe1999                     | Pokekoks            |
+| Darmanitan (Unovan)        | Neslug                          | G0LD Z!             |
+| Darmanitan (Galarian)      | EeVeeEe1999                     | leParagon           |
+| Maractus                   | COMBOY                          | COMBOY              |
+| Dwebble                    | bloodless                       | COMBOY              |
+| Crustle                    | bloodless                       | COMBOY              |
+| Scraggy                    | Pokekoks                        | Pokekoks            |
+| Scrafty                    | Pokekoks                        | Pokekoks            |
+| Sigilyph                   | Bummer                          | COMBOY              |
+| Yamask (Galarian)          | Pia Carrot                      | Pokekoks            |
+| Tirtouga                   | COMBOY                          | COMBOY              |
+| Carracosta                 | Chris2Balls                     | COMBOY              |
+| Archen                     | lakeofdance                     | COMBOY              |
+| Archeops                   | Jphyper                         | COMBOY              |
+| Zorua (Unovan)             | Bummer                          | COMBOY              |
+| Zoroark (Unovan)           | Bummer                          | Bummer              |
+| Solosis                    | Game Freak                      | COMBOY              |
+| Duosion                    | EeVeeEe1999                     | lakeofdance         |
+| Reuniclus                  | EeVeeEe1999                     | Game Freak          |
+| Deerling                   | Bummer                          | COMBOY              |
+| Sawsbuck                   | Maddalena                       | COMBOY              |
+| Frillish (Female)          | Game Freak                      | COMBOY              |
+| Frillish (Male)            | Pokekoks                        | Pokekoks            |
+| Jellicent (Female)         | COMBOY                          | COMBOY              |
+| Jellicent (Male)           | Pokekoks                        | Pokekoks            |
+| Joltik                     | COMBOY                          | COMBOY              |
+| Galvantula                 | COMBOY                          | COMBOY              |
+| Ferroseed                  | Bummer                          | Bummer              |
+| Ferrothorn                 | Bummer                          | Bummer              |
+| Tynamo                     | Bummer                          | COMBOY              |
+| Eelektrik                  | Bummer                          | COMBOY              |
+| Eelektross                 | Bummer                          | COMBOY              |
+| Elgyem                     | Pokekoks                        | Pokekoks            |
+| Beheeyem                   | Pokekoks                        | Pokekoks            |
+| Litwick                    | Bummer                          | Bummer              |
+| Lampent                    | Bummer                          | Bummer              |
+| Chandelure                 | Bummer                          | Bummer              |
+| Axew                       | Bummer                          | Bummer              |
+| Fraxure                    | Bummer                          | Bummer              |
+| Haxorus                    | Bummer                          | Bummer              |
+| Cubchoo                    | EeVeeEe1999                     | COMBOY              |
+| Beartic                    | COMBOY                          | COMBOY              |
+| Stunfisk (Unovan)          | Bummer                          | Bummer              |
+| Mienfoo                    | COMBOY                          | COMBOY              |
+| Mienshao                   | COMBOY                          | COMBOY              |
+| Druddigon                  | gmerc                           | Bummer              |
+| Golett                     | Bummer                          | Bummer              |
+| Golurk                     | Bummer                          | Bummer              |
+| Pawniard                   | COMBOY                          | COMBOY              |
+| Bisharp                    | Bummer                          | Bummer              |
+| Vullaby                    | COMBOY                          | COMBOY              |
+| Mandibuzz                  | COMBOY                          | COMBOY              |
+| Heatmor                    | Bummer                          | Bummer              |
+| Durant                     | Bummer                          | Bummer              |
+| Deino                      | Bummer                          | COMBOY              |
+| Zweilous                   | Bummer                          | Bummer              |
+| Hydreigon                  | Bronzeswagger                   | Bummer              |
+| Larvesta                   | Thor                            | COMBOY              |
+| Volcarona                  | Thor                            | COMBOY              |
+| Chespin                    | MrDollSteak                     | Chamber             |
+| Quilladin                  | Solo993                         | Chamber             |
+| Chesnaught                 | Solo993                         | Chamber             |
+| Fennekin                   | SupahSnivy                      | N-Kin               |
+| Braixen                    | Zorgoth120, Solo993             | Chamber             |
+| Delphox                    | Solo993                         | Wisgarus            |
+| Froakie                    | WAH!                            | Pia Carrot          |
+| Frogadier                  | Zorgoth120                      | Chamber             |
+| Greninja                   | Solo993                         | Chamber             |
+| Fletchling                 | WAH!                            | MrDollSteak         |
+| Fletchinder                | Zerudez                         | al199288            |
+| Talonflame                 | Mr. Dollsteak, Hiraethe         | MrDollSteak         |
+| Scatterbug                 | Hooded Bird                     | MrDollSteak         |
+| Spewpa                     | Hooded Bird                     | MrDollSteak         |
+| Vivillon                   | Kyledove                        | Solo993             |
+| Flabebe                    | TheCynicalPoet                  | leParagon           |
+| Floette                    | Pia Carrot                      | Pia Carrot          |
+| Florges                    | Monnotonnous Pixels             | Pia Carrot          |
+| Skiddo                     | Vale98PM                        | Bummer              |
+| Gogoat                     | Dragonball253                   | Bummer              |
+| Pancham                    | Pia Carrot                      | Chamber             |
+| Pangoro                    | Chamber                         | Chamber             |
+| Espurr                     | JaceDeane                       | Solo993             |
+| Meowstic (Female)          | Noscium                         | Faintster           |
+| Meowstic (Male)            | Pia Carrot                      | JaceDeane           |
+| Honedge                    | JaceDeane                       | JaceDeane           |
+| Doublade                   | Bummer                          | Bummer              |
+| Aegislash                  | Bummer                          | Bummer              |
+| Spritzee                   | lakeofdance                     | JaceDeane           |
+| Aromatisse                 | Bummer                          | JaceDeane           |
+| Swirlix                    | lakeofdance                     | COMBOY              |
+| Slurpuff                   | lakeofdance                     | COMBOY              |
+| Inkay                      | leParagon                       | leParagon           |
+| Malamar                    | Bummer                          | Bummer              |
+| Binacle                    | Bummer                          | Bummer              |
+| Barbaracle                 | Bummer                          | Bummer              |
+| Skrelp                     | Sleet                           | JaceDeane           |
+| Dragalge                   | Pia Carrot                      | Chamber             |
+| Helioptile                 | Wobblebuns                      | Chamber             |
+| Heliolisk                  | Chamber                         | Chamber             |
+| Tyrunt                     | Neslug                          | MrDollSteak, Bummer |
+| Tyrantrum                  | Bummer                          | MrDollSteak, Bummer |
+| Amaura                     | Chamber                         | Chamber             |
+| Aurorus                    | Chamber                         | JaceDeane           |
+| Sylveon                    | Solo993                         | Solo993             |
+| Hawlucha                   | Solo993                         | Solo993             |
+| Dedenne                    | Solo993                         | Solo993             |
+| Carbink                    | Bummer                          | JaceDeane           |
+| Goomy                      | Wobblebuns                      | MrDollSteak         |
+| Sliggoo (Kalosian)         | COMBOY                          | COMBOY              |
+| Sliggoo (Hisuian)          | Mirajii                         | COMBOY              |
+| Goodra (Kalosian)          | Wisgarus                        | Wisgarus            |
+| Goodra (Hisuian)           | Wisgarus                        | Wisgarus            |
+| Klefki                     | N-Kin                           | MrDollSteak         |
+| Phantump                   | Dragonball253                   | Bummer              |
+| Trevenant                  | Pokémon Grape                   | Bummer              |
+| Pumpkaboo                  | Wobblebuns                      | Wobblebuns          |
+| Gourgeist                  | Ben Sheldon (PokeStitchPatterns) | Fenne-King         |
+| Bergmite                   | Dragonball253                   | MrDollSteak         |
+| Avalugg (Kalosian)         | Bummer                          | Captain Cohete      |
+| Xerneas                    | MyLittleKeldeo                  | Pia Carrot          |
+| Yveltal                    | Fexiled                         | MrDollSteak         |
+| Zygarde                    | Fexiled                         | MrDollSteak         |
+| Diancie                    | JaceDeane                       | JaceDeane           |
+| Volcanion                  | RubenSalazar                    | leParagon           |
+| Rowlet                     | Enderific                       | JaceDeane           |
+| Dartrix                    | leParagon                       | leParagon           |
+| Decidueye (Alolan)         | JaegarLucciano                  | Falgaia             |
+| Decidueye (Hisuian)        | cure_pixel                      | utytft              |
+| Pikipek                    | SupahSanti                      | leParagon           |
+| Trumbeak                   | Pia Carrot                      | leParagon           |
+| Toucannon                  | Pia Carrot                      | leParagon           |
+| Yungoos                    | SupahSanti                      | DS-style Gen VII and Beyond Pokémon Sprite Repository in 64x64 |
+| Gumshoos                   | SupahSanti                      | DS-style Gen VII and Beyond Pokémon Sprite Repository in 64x64 |
+| Grubbin                    | Enderific                       | |
+| Charjabug                  | bloodless                       | leParagon |
+| Vikavolt                   | falgaia                         | Bummer |
+| Crabrawler                 | leParagon, Bummer               | leParagon, Bummer |
+| Crabomable                 | leParagon, Bummer               | JaegerLucciano23, Z-nogyroP, leParagon, Bummer |
+| Cutiefly                   | SupahSanti                      | Bummer    |
+| Ribombee                   | Bummer                          | leParagon |
+| Rockruff                   | SupahSanti                      | leParagon |
+| Lycanroc (Midday)          | Pia Carrot                      |           |
+| Lycanroc (Midnight)        | JaegarLucciano                  | leParagon |
+| Mareanie                   | leParagon                       | leParagon |
+| Toxapex                    | leParagon                       | leParagon |
+| Mudbray                    | SupahSanti                      | Bummer    |
+| Mudsdale                   | leParagon, Bummer               | leParagon, Bummer |
+| Dewpider                   | LakeOfDance                     | leParagon |
+| Araquanid                  | utytft                          | leParagon |
+| Fomantis                   | Pia Carrot                      | utytft    |
+| Lurantis                   | EeVeeEe1999                     | utytft    |
+| Morelull                   | leParagon, Bummer               | leParagon, Bummer |
+| Shiinotic                  | Bummer                          | leParagon, Bummer |
+| Stufful                    | SupahSanti                      | leParagon |
+| Bewear                     | SupahSanti                      | leParagon |
+| Oranguru                   | SupahSanti                      | leParagon |
+| Passimian                  | TheLunarNerd                    | leParagon |
+| Wimpod                     | Pia Carrot                      | leParagon |
+| Golisopod                  | LakeOfDance                     | Falgaia   |
+| Sandygast                  | SupahSanti                      | Z-nogyroP, goranthegreat |
+| Palossand                  | Bronzeswagger                   | Z-nogyroP, Kevin RDS, goranthegreat |
+| Pyukumuku                  | SupahSanti                      | princessofmusic |
+| Type: Null                 | CopyRobot1                      | |
+| Silvally                   | leParagon                       | leParagon |
+| Minior (Meteor)            | SupahSanti                      | PorousMist326, Pikafan2000, zerudez |
+| Minior (Core)              | Pia Carrot                      | PorousMist326, Pikafan2000, zerudez |
+| Komala                     | SupahSanti                      | leParagon         |
+| Turtonator                 | SupahSanti                      | leParagon         |
+| Togedemaru                 | Pia Carrot                      | Wisgarus          |
+| Mimikyu                    | SupahSanti                      | Pia Carrot        |
+| Drampa                     | SupahSanti                      | leParagon, Bummer |
+| Dhelmise                   | lakeofdance                     | leParagon         |
+| Jangmo-o                   | lakeofdance                     | leParagon         |
+| Hakamo-o                   | leParagon                       | leParagon         |
+| Kommo-o                    | lakeofdance                     | leParagon         |
+| Nihilego                   | lakeofdance                     | utytft            |
+| Buzzwole                   | lakeofdance                     | leParagon         |
+| Pheromosa                  | Pia Carrot                      | leParagon         |
+| Xurkitree                  | Splendidland, Bronzeswagger     | leParagon         |
+| Celesteela                 | JaegerLucciano23                | leParagon, JaegerLucciano23 |
+| Kartana                    | Pia Carrot                      | SharkGuy          |
+| Guzzlord                   | Pia Carrot                      | SharkGuy          |
+| Magearna                   | SupahSanti                      | leParagon         |
+| Stakataka                  | Pia Carrot                      | leParagon         |
+| Blacephlon                 | Pia Carrot                      | leParagon         |
+| Grookey                    | Involuntary-Twitch              | leParagon         |
+| Thwackey                   | Involuntary-Twitch              | leParagon         |
+| Rillaboom                  | leParagon                       | leParagon         |
+| Rookidee                   | leParagon                       | leParagon         |
+| Corvisquire                | leParagon                       | leParagon         |
+| Corviknight                | LucasSevero                     | leParagon         |
+| Blipbug                    | Enderific                       | utytft            |
+| Dottler                    | Menyu                           | utytft            |
+| Orbeetle                   | SkidMarc25                      | SkidMarc25        |
+| Nickit                     | Jimmy Fraser                    | utytft            |
+| Thievul                    | utytft                          | utytft            |
+| Gossifleur                 | JaceDeane                       | utytft            |
+| Eldegoss                   | JaceDeane                       | utytft            |
+| Wooloo                     | Bronzeswagger                   | leParagon         |
+| Dubwool                    | KingOfThe-X-Roads               | leParagon         |
+| Chewtle                    | Menyu                           | leParagon         |
+| Drednaw                    | EeVeeEe1999                     | utytft            |
+| Rolycoly                   | EeVeeEe1999, JaceDeane          | leParagon         |
+| Carkol                     | utytft                          | utytft            |
+| Coalossal                  | Menyu                           | utytft            |
+| Applin                     | utytft                          | utytft            |
+| Flapple                    | utytft                          | utytft            |
+| Appletun                   | utytft                          | utytft            |
+| Arrokuda                   | QuilChess                       | leParagon         |
+| Baraskewda                 | Menyu                           | Z-nogyroP         |
+| Toxel                      | lakeofdance                     | utytft            |
+| Toxtricity                 | utytft                          | utytft            |
+| Sizzlipede                 | utytft                          | utytft            |
+| Centiskrch                 | utytft                          | utytft            |
+| Clobbopus                  | EzerArt                         | Game Freak        |
+| Grapploct                  | King Panloco                    | Game Freak        |
+| Sinistea                   | EeVeeEe1999                     | Game Freak        |
+| Polteageist                | French Cyndaquil                | French Cyndaquil  |
+| Hatenna                    | Cinnaboopa                      | Game Freak        |
+| Hattrem                    | Cinnaboopa                      | Game Freak        |
+| Hatterene                  | SkidMarc25                      | leParagon         |
+| Obstagoon                  | French Cyndaquil                | French Cyndaquil  |
+| Perrserker                 | utytft                          | utytft            |
+| Cursola                    | Menyu                           | Menyu             |
+| Sirfetch'd                 | SkidMarc25                      | SkidMarc25        |
+| Mr. Rime                   | Menyu                           | utytft            |
+| Runerigus                  | EeVeeEe1999                     | utytft            |
+| Milcery                    | Wisgarus                        | leParagon         |
+| Alcremie                   | JaceDeane                       | leParagon         |
+| Falinks                    | Menyu                           | DS-style Gen VII and Beyond PokÃ©mon Sprite Repository in 64x64 |
+| Pincurchin                 | JaceDeane                       | utytft            |
+| Snom                       | Wisgarus                        | Wisgarus          |
+| Frosmoth                   | Menyu                           | utytft            |
+| Stonjourner                | Menyu                           | leParagon         |
+| Eiscue                     | Menyu                           | leParagon         |
+| Cufant                     | utytft                          | utytft            |
+| Copperajah                 | Enderific                       | utytft            |
+| Dracozolt                  | lakeofdance                     | utytft            |
+| Arctozolt                  | lakeofdance                     | utytft            |
+| Dracovish                  | utytft                          | TheAetherPlayer   |
+| Arctovish                  | utytft                          | utytft            |
+| Duraludon                  | Enderific, JaceDeane            | utytft            |
+| Dreepy                     | Enderific                       | tlefonmann        |
+| Drakloak                   | Enderific                       | utytft            |
+| Dragapult                  | Menyu                           | tlefonmann        |
+| Regieleki                  | Pokémon Daybreak/Aprogergely    | leParagon         |
+| Regidrago                  | CyndArts                        | leParagon         |
+| Wyrdeer                    | utytft, LucasSevero             | utytft            |
+| Kleavor                    | utytft                          | utytft            |
+| Ursaluna                   | cure_pixel                      | utytft            |
+| Basculegion (Male)         | LucasSevero                     | utytft            |
+| Basculegion (Female)       | utytft                          | utytft            |
+| Overqwil                   | utytft                          | utytft            |
+| Fuecoco                    | Tharkka                         | KingOfThe-X-Roads |
+| Crocalor                   | Egg3ggEgg                       | KingOfThe-X-Roads |
+| Skeledirge                 | Egg3ggEgg                       | Caruban           |
+| Fidough                    | Egg3ggEgg                       | Caruban           |
+| Dachsbun                   | Egg3ggEgg                       | Caruban           |
+| Tadbulb                    | Egg3ggEgg                       | KingOfThe-X-Roads |
+| Bellibolt                  | Egg3ggEgg                       | KingOfThe-X-Roads |
+| Wiglett                    | Pokets3                         | leParagon         |
+| Wugtrio                    | Egg3ggEgg                       | leParagon         |
+| Glimmet                    | Egg3ggEgg                       | Alxndre~◇         |
+| Glimmora                   | Egg3ggEgg                       | Z-nogyroP         |
+| Greavard                   | Egg3ggEgg                       | Alxndre~◇         |
+| Houndstone                 | Egg3ggEgg                       | Caruban           |
+| Flamigo                    | Egg3ggEgg                       | leParagon         |
+| Veluza                     | Egg3ggEgg                       | leParagon         |
+| Tatsugiri                  | Egg3ggEgg                       | leParagon         |
+| Clodsire                   | Egg3ggEgg                       | leParagon         |
+| Farigiraf                  | Egg3ggEgg                       | KingOfThe-X-Roads |
+| Wo-Chien                   | Egg3ggEgg                       | KingOfThe-X-Roads |
