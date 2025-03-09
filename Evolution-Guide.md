@@ -1,6 +1,6 @@
 WIP
 
-## Evolution Item Locations
+# Evolution Item Locations
 * ELECTIRIZER
     * In the northeast part of Route 4
     * Held by wild Electabuzz (5% chance)
@@ -66,7 +66,7 @@ WIP
 * UPGRADE
     * From an officer in Silph Co.
 
-## List of Pokemon Evolutions
+# List of Pokemon Evolutions
 * Bulbasaur
     * Evolves at level 16
 * Ivysaur
