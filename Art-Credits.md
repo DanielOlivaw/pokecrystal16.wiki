@@ -1,4 +1,4 @@
-### Menu Icons
+## Menu Icons
 Gen 1-2 menu icons: Emi Monserrate, Chamber, Solo993, Blue Emerald, Lake, Neslug, Pikachu25, Ryta
 
 Gen 3 menu icons: EeVeeEe1999, MegamanOmega, bloodless
@@ -7,7 +7,7 @@ Gen 5-7 menu icons: EeVeeEe1999
 
 Rowlet menu icon: Emi Monserrate
 
-### Character Sprites
+## Character Sprites
 Team Rocket Executive overworld & battle sprites: JaceDeane
 
 Blaine, Blue, Bugsy, Chuck, Clair, Janine, Lt. Surge, Morty, & Whitney battle sprites: Solo993
@@ -20,10 +20,10 @@ Female scientist battle sprite: Solo993
 
 Farfetch'd overworld sprite: Rangi
 
-### Other Art
+## Other Art
 Kanto badges: DarioEMeloD
 
-### Pokémon Battle Sprites
+## Pokémon Battle Sprites
 | Name | Front | Back |
 | :-------- | :------- | :------- |
 | Bulbasaur                  | Game Freak                       | Game Freak |
