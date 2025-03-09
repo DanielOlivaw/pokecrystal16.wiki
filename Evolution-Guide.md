@@ -1,21 +1,58 @@
 WIP
 
 ## Evolution Item Locations
+* ELECTIRIZER
+    * In the northeast part of Route 4
+    * Held by wild Electabuzz (5% chance)
 * FIRE STONE
     * Get a call from Schoolboy Alan on Route 36
     * Show a Growlithe to Bill's grandpa on Route 25
+* GALAR CUFF
+    * Not yet implemented
+* GALAR WREATH
+    * Not yet implemented
+* HEART STONE
+    * Get a call from Pokéfan Beverly in the National Park
+    * Whirl Islands B1F
+    * The studio on 5F of the Goldenrod Radio Tower
+    * From the shop on 4F of the Celadon Dept. Store
 * ICE STONE
     * Get a call from Bird Keeper Jose on Route 27
     * Show an Alolan Vulpix to Bill's grandpa on Route 25
     * Held by wild Bergmite (5% chance)
+* KANTO COIN, ALOLA COIN, and GALAR COIN
+    * From a gentleman in the Azalea Pokémon Center
+* KING'S ROCK
+    * From a man in Slowpoke Well B2F
+    * Held by wild Slowpoke, Slowbro, and Hariyama (5% chance)
 * LEAF STONE
     * Get a call from Picnicker Gina on Route 34
     * Show an Oddish to Bill's grandpa on Route 25
+* MAGMARIZER
+    * Held by wild Magmar (5% chance)
+* METAL COAT
+    * From the lost girl's grandpa on the S.S. Aqua
+    * Held by the Magneton received in a trade in the Kanto Power Plant
+    * Held by wild Magnemite, Magneton, Molancora, Angore, Skarmory, Steelix, and Bronzor (5% chance)
 * MOON STONE
     * On the west side of Tohjo Falls
     * Monday nights in Mt. Moon Square
     * Purchased by Mom if saving money
     * Held by wild Clefairy, Jigglypuff, and Lunatone (5% chance)
+* PROTECTOR
+    * Not yet implemented
+* SEA SCALE
+    * Mt. Mortar 2F
+    * In a treasure room in the Ruins of Alph
+    * On Route 20, outside the Seafoam Islands (hidden)
+    * Held by wild Horsea, Seadra, Dratini, and Dragonair (5% chance)
+* SHINY STONE
+    * Mt. Mortar 2F
+    * From the shop on 4F of the Celadon Dept. Store
+    * Held by wild Sableye and Boldore (5% chance)
+* SPELL TAG
+    * From Santos in Blackthorn City on a Saturday
+    * Held by wild Gastly, Haunter, Misdreavus, Duskull, Yamask, and Sandygast (5% chance)
 * SUN STONE
     * In a treasure room in the Ruins of Alph
     * First prize for winning the bug catching contest
@@ -23,6 +60,11 @@ WIP
 * THUNDERSTONE
     * Get a call from Lass Dana on Route 38
     * Show a Pichu to Bill's grandpa on Route 25
+* WATER STONE
+    * Get a call from Fisher Tully on Route 42
+    * Show a Staryu to Bill's grandpa on Route 25
+* UPGRADE
+    * From an officer in Silph Co.
 
 ## List of Pokemon Evolutions
 * Bulbasaur
@@ -84,6 +126,185 @@ WIP
     * Evolves when leveled up with high happiness
 * Oddish
     * Evolves at level 21
-* Nidorino
+* Gloom
     * Evolves when given a LEAF STONE
     * Evolves when given a SUN STONE
+* Paras
+    * Evolves at level 24
+* Venonat
+    * Evolves at level 31
+* Diglett
+    * Evolves at level 26
+* Meowth
+    * Evolves at level 28
+* Alolan Meowth
+    * Evolves when leveled up with high happiness
+* Galarian Meowth
+    * Evolves at level 28
+* Psyduck
+    * Evolves at level 33
+* Mankey
+    * Evolves at level 28
+* Growlithe
+    * Evolves when given a FIRE STONE
+* Hisuian Growlithe
+    * Evolves when given a FIRE STONE
+* Abra
+    * Evolves at level 16
+* Kadabra
+    * Evolves when given a HEART STONE
+* Machop
+    * Evolves at level 28
+* Machoke
+    * Evolves when given a HEART STONE
+* Bellsprout
+    * Evolves at level 21
+* Weepinbell
+    * Evolves when given a LEAF STONE
+* Tentacool
+    * Evolves at level 30
+* Geodude
+    * Evolves at level 25
+* Alolan Geodude
+    * Evolves at level 25
+* Graveler
+    * Evolves when given a HEART STONE
+* Alolan Graveler
+    * Evolves when given a HEART STONE
+* Ponyta
+    * Evolves at level 40
+* Galarian Ponyta
+    * Evolves at level 40
+* Slowpoke
+    * Evolves at level 37
+    * Evolves when leveled up while holding a KING'S ROCK
+* Galarian Slowpoke
+    * Evolves when given a GALAR CUFF
+    * Evolves when given a GALAR WREATH
+* Magnemite
+    * Evolves at level 30
+* Magneton
+    * Evolves when given a THUNDERSTONE
+* Farfetch'd
+    * Evolves when leveled up while knowing the move SLASH
+* Galarian Farfetch'd
+    * Evolves when leveled up while knowing the move BRICK BREAK
+* Doduo
+    * Evolves at level 31
+* Seel
+    * Evolves at level 34
+* Grimer
+    * Evolves at level 38
+* Shellder
+    * Evolves when given a WATER STONE
+* Gastly
+    * Evolves at level 25
+* Haunter
+    * Evolves when given a HEART STONE
+* Onix
+    * Evolves when leveled up while holding a METAL COAT
+* Drowzee
+    * Evolves at level 26
+* Krabby
+    * Evolves at level 28
+* Exeggcute
+    * Evolves when given a LEAF STONE
+    * The region where Exeggcute evolves seems to affect its final form...
+* Cubone
+    * Evolves at level 28
+    * The region where Cubone evolves seems to affect its final form...
+* Lickitung
+    * Evolves when leveled up while knowing the move ROLLOUT
+* Koffing
+    * Evolves at level 35
+    * The region where Koffing evolves seems to affect its final form...
+* Rhyhorn
+    * Evolves at level 42
+* Rhydon
+    * Evolves when leveled up while holding a PROTECTOR
+* Chansey
+    * Evolves when leveled up with high happiness
+* Tangela
+    * Evolves when leveled up while knowing the move ANCIENTPOWER
+* Horsea
+    * Evolves at level 32
+* Seadra
+    * Evolves when leveled up while holding a SEA SCALE
+* Goldeen
+    * Evolves at level 33
+* Staryu
+    * Evolves when given a WATER STONE
+* Galarian Mr. Mime
+    * Evolves at level 42
+* Scyther
+    * Evolves when leveled up while holding a METAL COAT
+* Electabuzz
+    * Evolves when leveled up while holding an ELECTIRIZER
+* Magmar
+    * Evolves when leveled up while holding a MAGMARIZER
+* Magikarp
+    * Evolves at level 20
+* Eevee
+    * Evolves when given a WATER STONE
+    * Evolves when given a THUNDERSTONE
+    * Evolves when given a FIRE STONE
+    * Evolves when given a LEAF STONE
+    * Evolves when given an ICE STONE
+    * Evolves when leveled up in daytime with high happiness
+    * Evolves when leveled up at night with high happiness
+    * Evolves when leveled up while knowing a fairy-type move
+* Porygon
+    * Evolves when leveled up while holding a UPGRADE
+* Omanyte
+    * Evolves at level 40
+* Kabuto
+    * Evolves at level 40
+* Tangel
+    * Evolves at level 18
+* Molancora
+    * Evolves at level 38
+* Meowsy
+    * Evolves when given a KANTO COIN
+    * Evolves when given an ALOLA COIN
+    * Evolves when given a GALAR COIN
+* Moibelle
+    * Evolves at level 28
+* Tyker
+    * Evolves at level 35
+* Kurstraw
+    * Evolves when leveled up at night while holding a SPELL TAG
+* Wolfrost
+    * Evolves at night at level 35
+* Chikorita
+    * Evolves at level 16
+* Bayleef
+    * Evolves at level 32
+* Cyndaquil
+    * Evolves at level 14
+* Quilava
+    * Evolves at level 36
+    * The region where Quilava evolves seems to affect its final form...
+* Totodile
+    * Evolves at level 18
+* Croconaw
+    * Evolves at level 30
+* Sentret
+    * Evolves at level 15
+* Hoothoot
+    * Evolves at level 20
+* Ledyba
+    * Evolves at level 18
+* Spinarak
+    * Evolves at level 22
+* Chinchou
+    * Evolves at level 27
+* Pichu
+    * Evolves when leveled up with high happiness
+* Cleffa
+    * Evolves when leveled up with high happiness
+* Igglybuff
+    * Evolves when leveled up with high happiness
+* Togepi
+    * Evolves when leveled up with high happiness
+* Togetic
+    * Evolves when given a SHINY STONE
