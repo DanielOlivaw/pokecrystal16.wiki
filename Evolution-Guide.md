@@ -1,6 +1,11 @@
 WIP
 
 # Evolution Item Locations
+* DUBIOUS DISC
+    * In a side room in Mt. Silver
+* DUSK STONE
+    * On the Blackthorn side of Dark Cave
+    * From the shop on 4F of the Celadon Dept. Store
 * ELECTIRIZER
     * In the northeast part of Route 4
     * Held by wild Electabuzz (5% chance)
@@ -39,8 +44,16 @@ WIP
     * Monday nights in Mt. Moon Square
     * Purchased by Mom if saving money
     * Held by wild Clefairy, Jigglypuff, and Lunatone (5% chance)
+* PEAT BLOCK
+    * Not yet implemented
 * PROTECTOR
     * Not yet implemented
+* RAZOR CLAW
+    * Seafoam Islands B1F
+* RAZOR FANG
+    * On Route 20, outside the Seafoam Islands (hidden)
+    * In the southern half of Viridian Forest
+    * Held by wild Gligar, Wolfrost, Warwolf, Carvanha, and Sharpedo (5% chance)
 * SEA SCALE
     * Mt. Mortar 2F
     * In a treasure room in the Ruins of Alph
@@ -308,3 +321,78 @@ WIP
     * Evolves when leveled up with high happiness
 * Togetic
     * Evolves when given a SHINY STONE
+* Natu
+    * Evolves at level 25
+* Mareep
+    * Evolves at level 15
+* Flaaffy
+    * Evolves at level 30
+* Marill
+    * Evolves at level 18
+* Beta Marill
+    * Evolves at level 18
+* Hoppip
+    * Evolves at level 18
+* Beta Hoppip
+    * Evolves at level 18
+* Skiploom
+    * Evolves at level 27
+* Beta Skiploom
+    * Evolves when leveled up with high happiness
+* Sunkern
+    * Evolves when given a SUN STONE
+* Yanma
+    * Evolves when leveled up while knowing the move ANCIENTPOWER
+* Wooper
+    * Evolves at level 20
+* Paldean Wooper
+    * Evolves at level 20
+* Murkrow
+    * Evolves when given a DUSK STONE
+* Misdreavus
+    * Evolves when given a DUSK STONE
+* Girafarig
+    * Evolves when leveled up while knowing the move TWIN BEAM
+* Pineco
+    * Evolves at level 31
+* Gligar
+    * Evolves when leveled up at night while holding a RAZOR FANG
+* Snubbull
+    * Evolves at level 23
+* Hisuian Qwilfish
+    * Evolves when leveled up while knowing the move BARB BARRAGE
+* Sneasel
+    * Evolves when leveled up at night while holding a RAZOR CLAW
+* Teddiursa
+    * Evolves at level 30
+* Beta Teddiursa
+    * Evolves when given a FIRE STONE
+* Ursaring
+    * Evolves when leveled up at night while holding a PEAT BLOCK
+* Slugma
+    * Evolves at level 38
+* Swinub
+    * Evolves at level 33
+* Piloswine
+    * Evolves when leveled up while knowing the move ANCIENTPOWER
+* Galarian Corsola
+    * Evolves at level 38
+* Remoraid
+    * Evolves at level 25
+    * The region where Remoraid evolves seems to affect its final form...
+* Houndour
+    * Evolves at level 24
+* Phanpy
+    * Evolves at level 25
+* Porygon2
+    * Evolves when leveled up while holding a DUBIOUS DISC
+* Stantler
+    * Evolves when leveled up while knowing the move ZEN HEADBUTT
+* Elekid
+    * Evolves at level 30
+* Magby
+    * Evolves at level 30
+* Larvitar
+    * Evolves at level 30
+* Pupitar
+    * Evolves at level 55
