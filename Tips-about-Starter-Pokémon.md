@@ -1,0 +1,1 @@
+Starters are only selected from one of the three pools when interacting with the corresponding pokéball in Elm's lab. To re-roll your starter options, just save before interacting with any of the pokéballs and reload as desired.
