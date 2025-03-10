@@ -21,9 +21,9 @@ Cut has been changed to have 70 power and deal double damage to grass-type Poké
 | Nail Down | Ghost | Physical | 35 | 85 | 10 | Pins the foe with a cursed nail. Traps and damages the target for 2-5 turns. |
 | Serene Bell | Normal | Status | - | 100 | 30 | Rings a calming chime that erases all worries. Eliminates all stat changes among battlers. |
 | Shatter Claw | Ice | Physical | 85 | 100 | 10 | Strikes with claws that can shatter blocks of ice. Deals double damage to frozen foes. |
-| Shield Bash | Steel | Physical | 80 | 100 | 10 | Slams the foe with a steel shield. Uses the user's defense instead of its attack to calculate damage. |
+| Shield Bash | Steel | Physical | 80 | 100 | 10 | Slams the foe with a hard shield. Uses the user's defense instead of its attack to calculate damage. |
 | Time Travel | Psychic | Special | 120 | 100 | 5 | Sends the user into the future to deliver a devastating attack. The user vanishes on the first turn. On the second turn, they reappear and attack. |
-| Uproot | Grass | Physical | 90 | 100 | 15 | The user tears up its roots to tackle the foe. If the user has used Ingrain, the effect ends and their speed is sharply raised. |
+| Uproot | Grass | Physical | 90 | 100 | 15 | The user uproots itself to tackle the foe. If the user has used Ingrain, the effect ends and their speed is sharply raised. |
 | Weathervane | Normal | Status | - | - | 20 | Changes the user's type to match the current weather. |
 | Wild Rage | Ice | Status | - | - | 20 | Drives the user into a berserker fury. Raises the user's attack and speed. |
 | Wind Ride | Flying | Physical | 50 | 100 | 20 | The user rides a gust of wind to tackle the foe. Raises the user's speed. |
