@@ -55,7 +55,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Arbok                      | Game Freak                       | Game Freak |
 | Pikachu                    | Game Freak                       | Game Freak |
 | Raichu (Kantonian)         | Game Freak                       | Game Freak |
-| Raichu (Alolan)            | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) |
+| Raichu (Alolan)            | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) |
 | Sandshrew (Kantonian)      | Game Freak                       | Game Freak |
 | Sandshrew (Alolan)         | Enderific                        | SkidMarc25 |
 | Sandslash (Kantonian)      | Game Freak                       | Game Freak |
@@ -108,19 +108,19 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Tentacool                  | Game Freak                       | Game Freak |
 | Tentacruel                 | Game Freak                       | Game Freak |
 | Geodude (Kantonian)        | Game Freak                       | Game Freak |
-| Geodude (Alolan)           | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) |
+| Geodude (Alolan)           | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) |
 | Graveler (Kantonian)        | Game Freak                       | Game Freak |
-| Graveler (Alolan)           | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) |
+| Graveler (Alolan)           | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) |
 | Golem (Kantonian)        | Game Freak                       | Game Freak |
-| Golem (Alolan)           | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) |
+| Golem (Alolan)           | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) |
 | Ponyta (Kantonian)        | Game Freak                       | Game Freak |
-| Ponyta (Galarian)           | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) |
+| Ponyta (Galarian)           | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) |
 | Rapidash (Kantonian)       | Game Freak                       | Game Freak |
 | Rapidash (Galarian)        | jushiicore                       | utytft     |
 | Slowpoke (Kantonian)       | Game Freak                       | Game Freak |
 | Slowpoke (Galarian)        | Enderific                        | Game Freak |
 | Slowbro (Kantonian)        | Game Freak                       | Game Freak |
-| Slowbro (Galarian)         | Enderific                        | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) |
+| Slowbro (Galarian)         | Enderific                        | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) |
 | Magnemite                  | Game Freak                       | Game Freak |
 | Magneton                   | Game Freak                       | Game Freak |
 | Farfetch'd (Kantonian)     | Game Freak                       | Game Freak |
@@ -144,7 +144,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Exeggutor (Alolan)         | SkidMarc25                       | Pia Carrot |
 | Cubone                     | Game Freak                       | Game Freak |
 | Marowak (Kantonian)        | Game Freak                       | Game Freak |
-| Marowak (Alolan)           | SkidMarc25                       | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) |
+| Marowak (Alolan)           | SkidMarc25                       | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) |
 | Lickitung                  | Game Freak                       | Game Freak |
 | Koffing                    | Game Freak                       | Game Freak |
 | Weezing (Kantonian)        | Game Freak                       | Game Freak |
@@ -197,20 +197,20 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 ## Gold/Silver Beta
 | Name | Front | Back |
 | :-------- | :------- | :------- |
-| Beta fire bear evo         | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta fire bear evo         | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
 | Beta Tangela pre-evo       | Game Freak |                      Game Freak |
 | Beta Marill evo            | Game Freak |                      Game Freak |
-| Beta fish                  | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta fish                  | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
 | Beta shark                 | Pokets3 |                         marcstuts0842 |
 | Beta Meowth pre-evo        | Game Freak |                      Game Freak |
-| Beta bell cat 1            | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
-| Beta bell cat 2            | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
-| Beta electric tiger 1      | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
-| Beta electric tiger 2      | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta bell cat 1            | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
+| Beta bell cat 2            | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
+| Beta electric tiger 1      | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
+| Beta electric tiger 2      | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
 | Beta Farfetch'd evo        | Menyu, Pia Carrot |               Game Freak |
-| Beta doll                  | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
-| Beta panda                 | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
-| Beta ice wolf 1            | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta doll                  | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
+| Beta panda                 | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
+| Beta ice wolf 1            | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
 | Beta ice wolf 2            | marcstuts0842 |                   marcstuts0842 |
 
 ## Generation II
@@ -253,11 +253,11 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Azumarill                  | Game Freak                      | Game Freak |
 | Sudowoodo                  | Game Freak                      | Game Freak |
 | Hoppip                     | Game Freak                      | Game Freak |
-| Beta Hoppip                | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta Hoppip                | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
 | Skiploom                   | Game Freak                       | Game Freak |
-| Beta Skiploom              | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta Skiploom              | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
 | Jumpluff                   | Game Freak                      | Game Freak |
-| Beta Jumpluff              | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta Jumpluff              | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
 | Sunkern                    | Game Freak                      | Game Freak |
 | Sunflora                   | Game Freak                      | Game Freak |
 | Yanma                      | Game Freak                      | Game Freak |
@@ -268,7 +268,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Umbreon                    | Game Freak                      | Game Freak |
 | Murkrow                    | Game Freak                      | Game Freak |
 | Slowking (Johtonian)       | Game Freak                      | Game Freak |
-| Slowking (Galarian)        | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) | Blue Emerald, solo993, Chamber, Lake, Neslug, Pikachu25, metalflygon08, JaceDeane, & flempa (Polished Crystal) |
+| Slowking (Galarian)        | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) | Blue Emerald, solo993, Chamber, <br>Lake, Neslug, Pikachu25, <br>metalflygon08, JaceDeane, <br>& flempa (Polished Crystal) |
 | Misdreavus                 | Game Freak                      | Game Freak |
 | Unown                      | Game Freak                      | Game Freak |
 | Wobbuffet                  | Game Freak                      | Game Freak |
@@ -287,7 +287,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Heracross                  | Game Freak                      | Game Freak |
 | Sneasel (Johtonian)        | Game Freak                      | Game Freak |
 | Teddiursa                  | Game Freak                      | Game Freak |
-| Beta Teddiursa             | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta Teddiursa             | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
 | Ursaring                   | Game Freak                      | Game Freak |
 | Slugma                     | Game Freak                      | Game Freak |
 | Magcargo                   | Game Freak                      | Game Freak |
@@ -297,7 +297,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Corsola (Galarian)         | utytft                          | utytft     |
 | Remoraid                   | Game Freak                      | Game Freak |
 | Octillery                  | Game Freak                      | Game Freak |
-| Beta Octillery             | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
+| Beta Octillery             | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, <br>Sam the Salmon & Souppotato <br>(Gold and Silver 97: Reforged) |
 | Delibird                   | Game Freak                      | Game Freak |
 | Mantine                    | Game Freak                      | Game Freak |
 | Skarmory                   | Game Freak                      | Game Freak |
@@ -345,7 +345,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Lombre                     | Blue Emerald                    | bloodless |
 | Ludicolo                   | Blue Emerald                    | bloodless |
 | Seedot                     | Blue Emerald                    | bloodless |
-| Nuzleaf                    | Blue Emerald, COMBOY            | bloodless |
+| Nuzleaf                    | Blue Emerald, <br>COMBOY            | bloodless |
 | Shiftry                    | Blue Emerald                    | COMBOY    |
 | Taillow                    | Blue Emerald                    | bloodless |
 | Swellow                    | Blue Emerald                    | bloodless |
@@ -553,7 +553,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Giratina                   | COMBOY                          | COMBOY              |
 | Cresselia                  | bloodless                       | bloodless           |
 | Darkrai                    | bloodless                       | COMBOY              |
-| Shaymin                    | bloodless, COMBOY               | COMBOY              |
+| Shaymin                    | bloodless, <br>COMBOY               | COMBOY              |
 | Arceus                     | bloodless                       | bloodless           |
 
 ## Generation V
@@ -702,8 +702,8 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Dragalge                   | Pia Carrot                      | Chamber             |
 | Helioptile                 | Wobblebuns                      | Chamber             |
 | Heliolisk                  | Chamber                         | Chamber             |
-| Tyrunt                     | Neslug                          | MrDollSteak, Bummer |
-| Tyrantrum                  | Bummer                          | MrDollSteak, Bummer |
+| Tyrunt                     | Neslug                          | MrDollSteak, <br>Bummer |
+| Tyrantrum                  | Bummer                          | MrDollSteak, <br>Bummer |
 | Amaura                     | Chamber                         | Chamber             |
 | Aurorus                    | Chamber                         | JaceDeane           |
 | Sylveon                    | Solo993                         | Solo993             |
@@ -719,7 +719,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Phantump                   | Dragonball253                   | Bummer              |
 | Trevenant                  | Pokémon Grape                   | Bummer              |
 | Pumpkaboo                  | Wobblebuns                      | Wobblebuns          |
-| Gourgeist                  | Ben Sheldon (PokeStitchPatterns) | Fenne-King         |
+| Gourgeist                  | Ben Sheldon <br>(PokeStitchPatterns) | Fenne-King         |
 | Bergmite                   | Dragonball253                   | MrDollSteak         |
 | Avalugg (Kalosian)         | Bummer                          | Captain Cohete      |
 | Xerneas                    | MyLittleKeldeo                  | Pia Carrot          |
@@ -738,13 +738,13 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Pikipek                    | SupahSanti                      | leParagon           |
 | Trumbeak                   | Pia Carrot                      | leParagon           |
 | Toucannon                  | Pia Carrot                      | leParagon           |
-| Yungoos                    | SupahSanti                      | DS-style Gen VII and Beyond Pokémon Sprite Repository in 64x64 |
-| Gumshoos                   | SupahSanti                      | DS-style Gen VII and Beyond Pokémon Sprite Repository in 64x64 |
+| Yungoos                    | SupahSanti                      | DS-style Gen VII and <br>Beyond Pokémon Sprite <br>Repository in 64x64 |
+| Gumshoos                   | SupahSanti                      | DS-style Gen VII and <br>Beyond Pokémon Sprite <br>Repository in 64x64 |
 | Grubbin                    | Enderific                       | |
 | Charjabug                  | bloodless                       | leParagon |
 | Vikavolt                   | falgaia                         | Bummer |
-| Crabrawler                 | leParagon, Bummer               | leParagon, Bummer |
-| Crabomable                 | leParagon, Bummer               | JaegerLucciano23, Z-nogyroP, leParagon, Bummer |
+| Crabrawler                 | leParagon, <br>Bummer               | leParagon, Bummer |
+| Crabomable                 | leParagon, <br>Bummer               | JaegerLucciano23, <br>Z-nogyroP, leParagon, <br>Bummer |
 | Cutiefly                   | SupahSanti                      | Bummer    |
 | Ribombee                   | Bummer                          | leParagon |
 | Rockruff                   | SupahSanti                      | leParagon |
@@ -753,31 +753,31 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Mareanie                   | leParagon                       | leParagon |
 | Toxapex                    | leParagon                       | leParagon |
 | Mudbray                    | SupahSanti                      | Bummer    |
-| Mudsdale                   | leParagon, Bummer               | leParagon, Bummer |
+| Mudsdale                   | leParagon, <br>Bummer               | leParagon, <br>Bummer |
 | Dewpider                   | LakeOfDance                     | leParagon |
 | Araquanid                  | utytft                          | leParagon |
 | Fomantis                   | Pia Carrot                      | utytft    |
 | Lurantis                   | EeVeeEe1999                     | utytft    |
-| Morelull                   | leParagon, Bummer               | leParagon, Bummer |
-| Shiinotic                  | Bummer                          | leParagon, Bummer |
+| Morelull                   | leParagon, <br>Bummer               | leParagon, <br>Bummer |
+| Shiinotic                  | Bummer                          | leParagon, <br>Bummer |
 | Stufful                    | SupahSanti                      | leParagon |
 | Bewear                     | SupahSanti                      | leParagon |
 | Oranguru                   | SupahSanti                      | leParagon |
 | Passimian                  | TheLunarNerd                    | leParagon |
 | Wimpod                     | Pia Carrot                      | leParagon |
 | Golisopod                  | LakeOfDance                     | Falgaia   |
-| Sandygast                  | SupahSanti                      | Z-nogyroP, goranthegreat |
-| Palossand                  | Bronzeswagger                   | Z-nogyroP, Kevin RDS, goranthegreat |
+| Sandygast                  | SupahSanti                      | Z-nogyroP, <br>goranthegreat |
+| Palossand                  | Bronzeswagger                   | Z-nogyroP, <br>Kevin RDS, <br>goranthegreat |
 | Pyukumuku                  | SupahSanti                      | princessofmusic |
 | Type: Null                 | CopyRobot1                      | |
 | Silvally                   | leParagon                       | leParagon |
-| Minior (Meteor)            | SupahSanti                      | PorousMist326, Pikafan2000, zerudez |
-| Minior (Core)              | Pia Carrot                      | PorousMist326, Pikafan2000, zerudez |
+| Minior (Meteor)            | SupahSanti                      | PorousMist326, <br>Pikafan2000, <br>zerudez |
+| Minior (Core)              | Pia Carrot                      | PorousMist326, <br>Pikafan2000, <br>zerudez |
 | Komala                     | SupahSanti                      | leParagon         |
 | Turtonator                 | SupahSanti                      | leParagon         |
 | Togedemaru                 | Pia Carrot                      | Wisgarus          |
 | Mimikyu                    | SupahSanti                      | Pia Carrot        |
-| Drampa                     | SupahSanti                      | leParagon, Bummer |
+| Drampa                     | SupahSanti                      | leParagon, <br>Bummer |
 | Dhelmise                   | lakeofdance                     | leParagon         |
 | Jangmo-o                   | lakeofdance                     | leParagon         |
 | Hakamo-o                   | leParagon                       | leParagon         |
@@ -785,8 +785,8 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Nihilego                   | lakeofdance                     | utytft            |
 | Buzzwole                   | lakeofdance                     | leParagon         |
 | Pheromosa                  | Pia Carrot                      | leParagon         |
-| Xurkitree                  | Splendidland, Bronzeswagger     | leParagon         |
-| Celesteela                 | JaegerLucciano23                | leParagon, JaegerLucciano23 |
+| Xurkitree                  | Splendidland, <br>Bronzeswagger     | leParagon         |
+| Celesteela                 | JaegerLucciano23                | leParagon, <br>JaegerLucciano23 |
 | Kartana                    | Pia Carrot                      | SharkGuy          |
 | Guzzlord                   | Pia Carrot                      | SharkGuy          |
 | Magearna                   | SupahSanti                      | leParagon         |
@@ -813,7 +813,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Dubwool                    | KingOfThe-X-Roads               | leParagon         |
 | Chewtle                    | Menyu                           | leParagon         |
 | Drednaw                    | EeVeeEe1999                     | utytft            |
-| Rolycoly                   | EeVeeEe1999, JaceDeane          | leParagon         |
+| Rolycoly                   | EeVeeEe1999, <br>JaceDeane          | leParagon         |
 | Carkol                     | utytft                          | utytft            |
 | Coalossal                  | Menyu                           | utytft            |
 | Applin                     | utytft                          | utytft            |
@@ -840,7 +840,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Runerigus                  | EeVeeEe1999                     | utytft            |
 | Milcery                    | Wisgarus                        | leParagon         |
 | Alcremie                   | JaceDeane                       | leParagon         |
-| Falinks                    | Menyu                           | DS-style Gen VII and Beyond PokÃ©mon Sprite Repository in 64x64 |
+| Falinks                    | Menyu                           | DS-style Gen VII and <br>Beyond Pokémon Sprite <br>Repository in 64x64 |
 | Pincurchin                 | JaceDeane                       | utytft            |
 | Snom                       | Wisgarus                        | Wisgarus          |
 | Frosmoth                   | Menyu                           | utytft            |
