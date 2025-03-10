@@ -88,198 +88,97 @@ WIP
 
 # List of Pokemon Evolutions
 ## Generation I
-* Bulbasaur
-    * Evolves at level 16
-* Ivysaur
-    * Evolves at level 32
-* Charmander
-    * Evolves at level 16
-* Charmeleon
-    * Evolves at level 36
-* Squirtle
-    * Evolves at level 16
-* Wartortle
-    * Evolves at level 36
-* Caterpie
-    * Evolves at level 7
-* Metapod
-    * Evolves at level 10
-* Weedle
-    * Evolves at level 7
-* Kakuna
-    * Evolves at level 10
-* Pidgey
-    * Evolves at level 18
-* Pidgeotto
-    * Evolves at level 36
-* Rattata
-    * Evolves at level 20
-* Alolan Rattata
-    * Evolves at level 20 at night
-* Ekans
-    * Evolves at level 22
-* Pikachu
-    * Evolves when given a THUNDERSTONE
-    * The region where Pikachu evolves seems to affect its final form...
-* Sandshrew
-    * Evolves at level 22
-* Alolan Sandshrew
-    * Evolves when given an ICE STONE
-* Nidoran♀
-    * Evolves at level 16
-* Nidorina
-    * Evolves when given a MOON STONE
-* Nidoran♂
-    * Evolves at level 16
-* Nidorino
-    * Evolves when given a MOON STONE
-* Clefairy
-    * Evolves when given a MOON STONE
-* Vulpix
-    * Evolves when given a FIRE STONE
-* Alolan Vulpix
-    * Evolves when given an ICE STONE
-* Jigglypuff
-    * Evolves when given a MOON STONE
-* Zubat
-    * Evolves at level 22
-* Golbat
-    * Evolves when leveled up with high happiness
-* Oddish
-    * Evolves at level 21
-* Gloom
-    * Evolves when given a LEAF STONE
-    * Evolves when given a SUN STONE
-* Paras
-    * Evolves at level 24
-* Venonat
-    * Evolves at level 31
-* Diglett
-    * Evolves at level 26
-* Meowth
-    * Evolves at level 28
-* Alolan Meowth
-    * Evolves when leveled up with high happiness
-* Galarian Meowth
-    * Evolves at level 28
-* Psyduck
-    * Evolves at level 33
-* Mankey
-    * Evolves at level 28
-* Growlithe
-    * Evolves when given a FIRE STONE
-* Hisuian Growlithe
-    * Evolves when given a FIRE STONE
-* Abra
-    * Evolves at level 16
-* Kadabra
-    * Evolves when given a HEART STONE
-* Machop
-    * Evolves at level 28
-* Machoke
-    * Evolves when given a HEART STONE
-* Bellsprout
-    * Evolves at level 21
-* Weepinbell
-    * Evolves when given a LEAF STONE
-* Tentacool
-    * Evolves at level 30
-* Geodude
-    * Evolves at level 25
-* Alolan Geodude
-    * Evolves at level 25
-* Graveler
-    * Evolves when given a HEART STONE
-* Alolan Graveler
-    * Evolves when given a HEART STONE
-* Ponyta
-    * Evolves at level 40
-* Galarian Ponyta
-    * Evolves at level 40
-* Slowpoke
-    * Evolves at level 37
-    * Evolves when leveled up while holding a KING'S ROCK
-* Galarian Slowpoke
-    * Evolves when given a GALAR CUFF
-    * Evolves when given a GALAR WREATH
-* Magnemite
-    * Evolves at level 30
-* Magneton
-    * Evolves when given a THUNDERSTONE
-* Farfetch'd
-    * Evolves when leveled up while knowing the move SLASH
-* Galarian Farfetch'd
-    * Evolves when leveled up while knowing the move BRICK BREAK
-* Doduo
-    * Evolves at level 31
-* Seel
-    * Evolves at level 34
-* Grimer
-    * Evolves at level 38
-* Shellder
-    * Evolves when given a WATER STONE
-* Gastly
-    * Evolves at level 25
-* Haunter
-    * Evolves when given a HEART STONE
-* Onix
-    * Evolves when leveled up while holding a METAL COAT
-* Drowzee
-    * Evolves at level 26
-* Krabby
-    * Evolves at level 28
-* Exeggcute
-    * Evolves when given a LEAF STONE
-    * The region where Exeggcute evolves seems to affect its final form...
-* Cubone
-    * Evolves at level 28
-    * The region where Cubone evolves seems to affect its final form...
-* Lickitung
-    * Evolves when leveled up while knowing the move ROLLOUT
-* Koffing
-    * Evolves at level 35
-    * The region where Koffing evolves seems to affect its final form...
-* Rhyhorn
-    * Evolves at level 42
-* Rhydon
-    * Evolves when leveled up while holding a PROTECTOR
-* Chansey
-    * Evolves when leveled up with high happiness
-* Tangela
-    * Evolves when leveled up while knowing the move ANCIENTPOWER
-* Horsea
-    * Evolves at level 32
-* Seadra
-    * Evolves when leveled up while holding a SEA SCALE
-* Goldeen
-    * Evolves at level 33
-* Staryu
-    * Evolves when given a WATER STONE
-* Galarian Mr. Mime
-    * Evolves at level 42
-* Scyther
-    * Evolves when leveled up while holding a METAL COAT
-* Electabuzz
-    * Evolves when leveled up while holding an ELECTIRIZER
-* Magmar
-    * Evolves when leveled up while holding a MAGMARIZER
-* Magikarp
-    * Evolves at level 20
-* Eevee
-    * Evolves when given a WATER STONE
-    * Evolves when given a THUNDERSTONE
-    * Evolves when given a FIRE STONE
-    * Evolves when given a LEAF STONE
-    * Evolves when given an ICE STONE
-    * Evolves when leveled up in daytime with high happiness
-    * Evolves when leveled up at night with high happiness
-    * Evolves when leveled up while knowing a fairy-type move
-* Porygon
-    * Evolves when leveled up while holding a UPGRADE
-* Omanyte
-    * Evolves at level 40
-* Kabuto
-    * Evolves at level 40
+| Name | Method |
+| :--- | :--- |
+| Bulbasaur | Evolves at level 16 |
+| Ivysaur | Evolves at level 32 |
+| Charmander | Evolves at level 16 |
+| Charmeleon | Evolves at level 36 |
+| Squirtle | Evolves at level 16 |
+| Wartortle | Evolves at level 36 |
+| Caterpie |  Evolves at level 7 |
+| Metapod |  Evolves at level 10 |
+| Weedle |  Evolves at level 7 |
+| Kakuna |  Evolves at level 10 |
+| Pidgey |  Evolves at level 18 |
+| Pidgeotto |  Evolves at level 36 |
+| Rattata |  Evolves at level 20 |
+| Alolan Rattata |  Evolves at level 20 at night |
+| Ekans |  Evolves at level 22 |
+| Pikachu | Evolves when given a THUNDERSTONE <br>_The region where Pikachu evolves seems to affect its final form..._ |
+| Sandshrew |  Evolves at level 22 |
+| Alolan Sandshrew |  Evolves when given an ICE STONE |
+| Nidoran♀ |  Evolves at level 16 |
+| Nidorina |  Evolves when given a MOON STONE |
+| Nidoran♂ |  Evolves at level 16 |
+| Nidorino |  Evolves when given a MOON STONE |
+| Clefairy |  Evolves when given a MOON STONE |
+| Vulpix |  Evolves when given a FIRE STONE |
+| Alolan Vulpix |  Evolves when given an ICE STONE |
+| Jigglypuff |  Evolves when given a MOON STONE |
+| Zubat |  Evolves at level 22 |
+| Golbat |  Evolves when leveled up with high happiness |
+| Oddish |  Evolves at level 21 |
+| Gloom | Evolves when given a LEAF STONE <br>Evolves when given a SUN STONE |
+| Paras |  Evolves at level 24 |
+| Venonat |  Evolves at level 31 |
+| Diglett |  Evolves at level 26 |
+| Meowth |  Evolves at level 28 |
+| Alolan Meowth |  Evolves when leveled up with high happiness |
+| Galarian Meowth |  Evolves at level 28 |
+| Psyduck |  Evolves at level 33 |
+| Mankey |  Evolves at level 28 |
+| Growlithe |  Evolves when given a FIRE STONE |
+| Hisuian Growlithe |  Evolves when given a FIRE STONE |
+| Abra |  Evolves at level 16 |
+| Kadabra |  Evolves when given a HEART STONE |
+| Machop |  Evolves at level 28 |
+| Machoke |  Evolves when given a HEART STONE |
+| Bellsprout |  Evolves at level 21 |
+| Weepinbell |  Evolves when given a LEAF STONE |
+| Tentacool |  Evolves at level 30 |
+| Geodude |  Evolves at level 25 |
+| Alolan Geodude |  Evolves at level 25 |
+| Graveler |  Evolves when given a HEART STONE |
+| Alolan Graveler |  Evolves when given a HEART STONE |
+| Ponyta |  Evolves at level 40 |
+| Galarian Ponyta |  Evolves at level 40 |
+| Slowpoke | Evolves at level 37 <br>Evolves when leveled up while holding a KING'S ROCK |
+| Galarian Slowpoke | Evolves when given a GALAR CUFF <br>Evolves when given a GALAR WREATH |
+| Magnemite |  Evolves at level 30 |
+| Magneton |  Evolves when given a THUNDERSTONE |
+| Farfetch'd |  Evolves when leveled up while knowing the move SLASH |
+| Galarian Farfetch'd |  Evolves when leveled up while knowing the move BRICK BREAK |
+| Doduo |  Evolves at level 31 |
+| Seel |  Evolves at level 34 |
+| Grimer |  Evolves at level 38 |
+| Shellder |  Evolves when given a WATER STONE |
+| Gastly |  Evolves at level 25 |
+| Haunter |  Evolves when given a HEART STONE |
+| Onix |  Evolves when leveled up while holding a METAL COAT |
+| Drowzee |  Evolves at level 26 |
+| Krabby |  Evolves at level 28 |
+| Exeggcute |  Evolves when given a LEAF STONE <br>_The region where Exeggcute evolves seems to affect its final form..._ |
+| Cubone | Evolves at level 28 <br>_The region where Cubone evolves seems to affect its final form..._ |
+| Lickitung | Evolves when leveled up while knowing the move ROLLOUT |
+| Koffing | Evolves at level 35 <br>_The region where Koffing evolves seems to affect its final form..._ |
+| Rhyhorn |  Evolves at level 42 |
+| Rhydon |  Evolves when leveled up while holding a PROTECTOR |
+| Chansey |  Evolves when leveled up with high happiness |
+| Tangela |  Evolves when leveled up while knowing the move ANCIENTPOWER |
+| Horsea |  Evolves at level 32 |
+| Seadra |  Evolves when leveled up while holding a SEA SCALE |
+| Goldeen |  Evolves at level 33 |
+| Staryu |  Evolves when given a WATER STONE |
+| Galarian Mr. Mime |  Evolves at level 42 |
+| Scyther |  Evolves when leveled up while holding a METAL COAT |
+| Electabuzz |  Evolves when leveled up while holding an ELECTIRIZER |
+| Magmar |  Evolves when leveled up while holding a MAGMARIZER |
+| Magikarp |  Evolves at level 20 |
+| Eevee | Evolves when given a WATER STONE <br>Evolves when given a THUNDERSTONE <br>Evolves when given a FIRE STONE <br>Evolves when given a LEAF STONE <br>Evolves when given an ICE STONE <br>Evolves when leveled up in daytime with high happiness <br>Evolves when leveled up at night with high happiness <br>Evolves when leveled up while knowing a fairy-type move |
+| Porygon |  Evolves when leveled up while holding a UPGRADE |
+| Omanyte |  Evolves at level 40 |
+| Kabuto |  Evolves at level 40 |
 
 ## Gold/Silver Beta
 * Tangel
