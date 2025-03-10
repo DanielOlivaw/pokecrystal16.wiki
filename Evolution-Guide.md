@@ -47,6 +47,8 @@ WIP
     * Monday nights in Mt. Moon Square
     * Purchased by Mom if saving money
     * Held by wild Clefairy, Jigglypuff, and Lunatone (5% chance)
+* OVAL STONE
+    * Rock Tunnel 1F
 * PEAT BLOCK
     * Not yet implemented
 * PROTECTOR
@@ -514,3 +516,79 @@ WIP
     * Evolves at level 30
 * Shelgon
     * Evolves at level 50
+
+## Generation IV
+* Turtwig
+    * Evolves at level 18
+* Grotle
+    * Evolves at level 32
+* Chimchar
+    * Evolves at level 14
+* Monferno
+    * Evolves at level 36
+* Piplup
+    * Evolves at level 16
+* Prinplup
+    * Evolves at level 36
+* Starly
+    * Evolves at level 14
+* Staravia
+    * Evolves at level 34
+* Bidoof
+    * Evolves at level 15
+* Shinx
+    * Evolves at level 15
+* Luxio
+    * Evolves at level 30
+* Budew
+    * Evolves when leveled up in daytime with high happiness
+* Cranidos
+    * Evolves at level 30
+* Shieldon
+    * Evolves at level 30
+* Burmy
+    * Evolves at level 20
+* Combee
+    * Evolves at level 21 (female only)
+* Buizel
+    * Evolves at level 26
+* Shellos
+    * Evolves at level 30
+* Drifloon
+    * Evolves at level 28
+* Buneary
+    * Evolves when leveled up with high happiness
+* Glameow
+    * Evolves at level 38
+* Chingling
+    * Evolves when leveled up at night with high happiness
+* Stunky
+    * Evolves at level 34
+* Bronzor
+    * Evolves at level 33
+* Bonsly
+    * Evolves when leveled up while knowing the move MIMIC
+* Mime Jr.
+    * Evolves when leveled up while knowing the move MIMIC
+* Happiny
+    * Evolves when leveled up in daytime while holding an OVAL STONE
+* Gible
+    * Evolves at level 24
+* Gabite
+    * Evolves at level 48
+* Munchlax
+    * Evolves when leveled up with high happiness
+* Riolu
+    * Evolves when leveled up in daytime with high happiness
+* Hippopotas
+    * Evolves at level 34
+* Skorupi
+    * Evolves at level 40
+* Croagunk
+    * Evolves at level 37
+* Finneon
+    * Evolves at level 31
+* Mantyke
+    * Evolves when leveled up with Remoraid in the party
+* Snover
+    * Evolves at level 40
