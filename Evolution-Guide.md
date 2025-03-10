@@ -85,6 +85,7 @@ WIP
     * From an officer in Silph Co.
 
 # List of Pokemon Evolutions
+## Generation I
 * Bulbasaur
     * Evolves at level 16
 * Ivysaur
@@ -277,6 +278,8 @@ WIP
     * Evolves at level 40
 * Kabuto
     * Evolves at level 40
+
+## Gold/Silver Beta
 * Tangel
     * Evolves at level 18
 * Molancora
@@ -293,6 +296,8 @@ WIP
     * Evolves when leveled up at night while holding a SPELL TAG
 * Wolfrost
     * Evolves at night at level 35
+
+## Generation II
 * Chikorita
     * Evolves at level 16
 * Bayleef
@@ -401,6 +406,8 @@ WIP
     * Evolves at level 30
 * Pupitar
     * Evolves at level 55
+
+## Generation III
 * Treecko
     * Evolves at level 16
 * Grovyle
