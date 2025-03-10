@@ -1,13 +1,16 @@
 WIP
 
 # Evolution Item Locations
+* DAWN STONE
+    * Whirl Islands B2F
+    * From the shop on 4F of the Celadon Dept. Store
 * DUBIOUS DISC
-    * In a side room in Mt. Silver
+    * Mt. Silver cave
 * DUSK STONE
     * On the Blackthorn side of Dark Cave
     * From the shop on 4F of the Celadon Dept. Store
 * ELECTIRIZER
-    * In the northeast part of Route 4
+    * Route 4
     * Held by wild Electabuzz (5% chance)
 * FIRE STONE
     * Get a call from Schoolboy Alan on Route 36
@@ -52,8 +55,10 @@ WIP
     * Seafoam Islands B1F
 * RAZOR FANG
     * On Route 20, outside the Seafoam Islands (hidden)
-    * In the southern half of Viridian Forest
+    * Viridian Forest
     * Held by wild Gligar, Wolfrost, Warwolf, Carvanha, and Sharpedo (5% chance)
+* REAPER CLOTH
+    * Mt. Silver exterior
 * SEA SCALE
     * Mt. Mortar 2F
     * In a treasure room in the Ruins of Alph
@@ -396,3 +401,109 @@ WIP
     * Evolves at level 30
 * Pupitar
     * Evolves at level 55
+* Treecko
+    * Evolves at level 16
+* Grovyle
+    * Evolves at level 36
+* Torchic
+    * Evolves at level 16
+* Combusken
+    * Evolves at level 36
+* Mudkip
+    * Evolves at level 16
+* Marshtomp
+    * Evolves at level 36
+* Zigzagoon
+    * Evolves at level 20
+* Galarian Zigzagoon
+    * Evolves at level 20
+* Galarian Linoone
+    * Evolves at night at level 35
+* Lotad
+    * Evolves at level 14
+* Lombre
+    * Evolves when given a WATER STONE
+* Seedot
+    * Evolves at level 14
+* Nuzleaf
+    * Evolves when given a LEAF STONE
+* Taillow
+    * Evolves at level 22
+* Wingull
+    * Evolves at level 25
+* Ralts
+    * Evolves at level 20
+* Kirlia
+    * Evolves at level 30
+    * Evolves when given a DAWN STONE (male only)
+* Surskit
+    * Evolves at level 22
+* Shroomish
+    * Evolves at level 23
+* Whismur
+    * Evolves at level 20
+* Loudred
+    * Evolves at level 40
+* Makuhita
+    * Evolves at level 24
+* Azurill
+    * Evolves when leveled up with high happiness
+    * The region where Azurill evolves seems to affect its final form...
+* Nosepass
+    * Evolves when given a THUNDERSTONE
+* Skitty
+    * Evolves when given a MOON STONE
+* Aron
+    * Evolves at level 32
+* Lairon
+    * Evolves at level 42
+* Meditite
+    * Evolves at level 37
+* Roselia
+    * Evolves when given a SHINY STONE
+* Gulpin
+    * Evolves at level 26
+* Carvanha
+    * Evolves at level 30
+* Wailmer
+    * Evolves at level 40
+* Numel
+    * Evolves at level 33
+* Trapinch
+    * Evolves at level 35
+* Vibrava
+    * Evolves at level 45
+* Swablu
+    * Evolves at level 35
+* Barboach
+    * Evolves at level 30
+* Corphish
+    * Evolves at level 30
+* Baltoy
+    * Evolves at level 36
+* Lileep
+    * Evolves at level 40
+* Anorith
+    * Evolves at level 40
+* Feebas
+    * Evolves when leveled up while holding a SEA SCALE
+* Duskull
+    * Evolves at level 36
+* Dusclops
+    * Evolves when leveled up while holding a REAPER CLOTH
+* Wynaut
+    * Evolves at level 15
+* Snorunt
+    * Evolves at level 42
+    * Evolves when given a DAWN STONE (female only)
+* Spheal
+    * Evolves at level 32
+* Sealeo
+    * Evolves at level 44
+* Clamperl
+    * Evolves when leveled up while holding a RAZOR FANG
+    * Evolves when leveled up while holding a SEA SCALE
+* Bagon
+    * Evolves at level 30
+* Shelgon
+    * Evolves at level 50
