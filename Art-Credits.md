@@ -26,6 +26,7 @@ Kanto badges: DarioEMeloD
 # Pokémon Battle Sprites
 Note: Some Pokemon listed below are not implemented in the current version of the game. This list is to give credit for all sprites included in the repo.
 
+## Generation I
 | Name | Front | Back |
 | :-------- | :------- | :------- |
 | Bulbasaur                  | Game Freak                       | Game Freak |
@@ -192,6 +193,10 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Dragonite                  | Game Freak                       | Game Freak |
 | Mewtwo                     | Game Freak                       | Game Freak |
 | Mew                        | JaceDeane, LouLilie              | Game Freak |
+
+## Gold/Silver Beta
+| Name | Front | Back |
+| :-------- | :------- | :------- |
 | Beta fire bear evo         | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
 | Beta Tangela pre-evo       | Game Freak |                      Game Freak |
 | Beta Marill evo            | Game Freak |                      Game Freak |
@@ -207,6 +212,10 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Beta panda                 | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
 | Beta ice wolf 1            | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) | Rool, Smalls, Pik, Bencc, Nuuk, Scarlax, Sam the Salmon & Souppotato (Gold and Silver 97: Reforged) |
 | Beta ice wolf 2            | marcstuts0842 |                   marcstuts0842 |
+
+## Generation II
+| Name | Front | Back |
+| :-------- | :------- | :------- |
 | Chikorita                  | Game Freak                      | Game Freak |
 | Bayleef                    | Game Freak                      | Game Freak |
 | Meganium                   | Game Freak                      | Game Freak |
@@ -313,6 +322,10 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Lugia                      | Game Freak                      | Game Freak |
 | Ho-oh                      | Game Freak                      | Game Freak |
 | Celebi                     | Game Freak                      | Game Freak |
+
+## Generation III
+| Name | Front | Back |
+| :-------- | :------- | :------- |
 | Treecko                    | Blue Emerald                    | bloodless |
 | Grovyle                    | Blue Emerald                    | bloodless |
 | Sceptile                   | Blue Emerald                    | bloodless |
@@ -434,6 +447,10 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Rayquaza                   | Blue Emerald                    | bloodless |
 | Jirachi                    | Blue Emerald                    | bloodless |
 | Deoxys                     | Blue Emerald                    | bloodless |
+
+## Generation IV
+| Name | Front | Back |
+| :-------- | :------- | :------- |
 | Turtwig                    | bloodless                       | bloodless |
 | Grotle                     | bloodless                       | bloodless |
 | Torterra                   | Bummer                          | bloodless |
@@ -538,6 +555,10 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Darkrai                    | bloodless                       | COMBOY              |
 | Shaymin                    | bloodless, COMBOY               | COMBOY              |
 | Arceus                     | bloodless                       | bloodless           |
+
+## Generation V
+| Name | Front | Back |
+| :-------- | :------- | :------- |
 | Snivy                      | EeVeeEe1999                     | COMBOY              |
 | Servine                    | EeVeeEe1999                     | COMBOY              |
 | Serperior                  | EeVeeEe1999                     | COMBOY              |
@@ -637,6 +658,10 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Hydreigon                  | Bronzeswagger                   | Bummer              |
 | Larvesta                   | Thor                            | COMBOY              |
 | Volcarona                  | Thor                            | COMBOY              |
+
+## Generation VI
+| Name | Front | Back |
+| :-------- | :------- | :------- |
 | Chespin                    | MrDollSteak                     | Chamber             |
 | Quilladin                  | Solo993                         | Chamber             |
 | Chesnaught                 | Solo993                         | Chamber             |
@@ -702,6 +727,10 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Zygarde                    | Fexiled                         | MrDollSteak         |
 | Diancie                    | JaceDeane                       | JaceDeane           |
 | Volcanion                  | RubenSalazar                    | leParagon           |
+
+## Generation VII
+| Name | Front | Back |
+| :-------- | :------- | :------- |
 | Rowlet                     | Enderific                       | JaceDeane           |
 | Dartrix                    | leParagon                       | leParagon           |
 | Decidueye (Alolan)         | JaegarLucciano                  | Falgaia             |
@@ -763,6 +792,10 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Magearna                   | SupahSanti                      | leParagon         |
 | Stakataka                  | Pia Carrot                      | leParagon         |
 | Blacephlon                 | Pia Carrot                      | leParagon         |
+
+## Generation VIII
+| Name | Front | Back |
+| :-------- | :------- | :------- |
 | Grookey                    | Involuntary-Twitch              | leParagon         |
 | Thwackey                   | Involuntary-Twitch              | leParagon         |
 | Rillaboom                  | leParagon                       | leParagon         |
@@ -825,12 +858,20 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Dragapult                  | Menyu                           | tlefonmann        |
 | Regieleki                  | Pokémon Daybreak/Aprogergely    | leParagon         |
 | Regidrago                  | CyndArts                        | leParagon         |
+
+## Legends Arceus
+| Name | Front | Back |
+| :-------- | :------- | :------- |
 | Wyrdeer                    | utytft, LucasSevero             | utytft            |
 | Kleavor                    | utytft                          | utytft            |
 | Ursaluna                   | cure_pixel                      | utytft            |
 | Basculegion (Male)         | LucasSevero                     | utytft            |
 | Basculegion (Female)       | utytft                          | utytft            |
 | Overqwil                   | utytft                          | utytft            |
+
+## Generation IX
+| Name | Front | Back |
+| :-------- | :------- | :------- |
 | Fuecoco                    | Tharkka                         | KingOfThe-X-Roads |
 | Crocalor                   | Egg3ggEgg                       | KingOfThe-X-Roads |
 | Skeledirge                 | Egg3ggEgg                       | Caruban           |
