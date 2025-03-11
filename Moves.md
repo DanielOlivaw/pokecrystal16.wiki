@@ -18,7 +18,7 @@ Cut has been changed to have 70 power and deal double damage to grass-type Poké
 | Jaw Clamp | Steel | Physical | 35 | 85 | 15 | Clamps down with steel jaws. Traps and damages the target for 2-5 turns. |
 | Magnet Grip | Electric| Special | 80 | 100 | 20 | Imprisons the foe in a strong magnetic field. Prevents the foe from fleeing or switching out. |
 | Misty Ambush | Fairy | Physical | 110 | 70 | 10 | Creeps through fog to strike the foe. Always hits in misty weather. Has 50% accuracy in harsh sunlight. Has a 10% chance to make the foe flinch. |
-| Nail Down | Ghost | Physical | 35 | 85 | 10 | Pins the foe with a cursed nail. Traps and damages the target for 2-5 turns. |
+| Nail Down | Ghost | Physical | 35 | 85 | 10 | Pins the foe with a cursed nail. Traps and damages the target for 2-5 turns and lowers their speed. |
 | Serene Bell | Normal | Status | - | 100 | 30 | Rings a calming chime that erases all worries. Eliminates all stat changes among battlers. |
 | Shatter Claw | Ice | Physical | 85 | 100 | 10 | Strikes with claws that can shatter blocks of ice. Deals double damage to frozen foes. |
 | Shield Bash | Steel | Physical | 80 | 100 | 10 | Slams the foe with a hard shield. Uses the user's defense instead of its attack to calculate damage. |
