@@ -175,7 +175,7 @@ WIP
 | Electabuzz |  Evolves when leveled up while holding an ELECTIRIZER |
 | Magmar |  Evolves when leveled up while holding a MAGMARIZER |
 | Magikarp |  Evolves at level 20 |
-| Eevee | Evolves when given a WATER STONE <br>Evolves when given a THUNDERSTONE <br>Evolves when given a FIRE STONE <br>Evolves when given a LEAF STONE <br>Evolves when given an ICE STONE <br>Evolves when leveled up in daytime with high happiness <br>Evolves when leveled up at night with high happiness <br>Evolves when leveled up while knowing a fairy-type move |
+| Eevee | Evolves when given a WATER STONE <br>Evolves when given a THUNDERSTONE <br>Evolves when given a FIRE STONE <br>Evolves when given a LEAF STONE <br>Evolves when given an ICE STONE <br>Evolves when leveled up in daytime with high happiness <br>Evolves when leveled up at night with high happiness <br>Evolves when leveled up with high happiness while knowing a fairy-type move |
 | Porygon |  Evolves when leveled up while holding a UPGRADE |
 | Omanyte |  Evolves at level 40 |
 | Kabuto |  Evolves at level 40 |
