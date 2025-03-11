@@ -86,7 +86,7 @@ WIP
 * UPGRADE
     * From an officer in Silph Co.
 
-# List of Pokemon Evolutions
+# List of Pokémon Evolutions
 ## Generation I
 | Name | Method |
 | :--- | :--- |
