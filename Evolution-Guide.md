@@ -10,8 +10,8 @@ WIP
 | FIRE STONE | Vulpix<br>Growlithe<br>Hisuian Growlithe<br>Eevee | Get a call from Schoolboy Alan on Route 36<br>Show a Growlithe to Bill's grandpa on Route 25 |
 | GALAR CUFF | Galarian Slowpoke | _Not yet implemented_ |
 | GALAR WREATH | Galarian Slowpoke | _Not yet implemented_ |
-| HEART STONE | Kadabra<br>Machoke<br>Graveler<br>Alolan Graveler<br>Haunter<br>Boldore<br>Gurdurr<br>Phantump<br>Pumpkaboo | Get a call from Pokéfan Beverly in the National Park<br>Whirl Islands B1F<br>The studio on 5F of the Goldenrod Radio Tower<br>From the shop on 4F of the Celadon Dept. Store |
-| ICE STONE | Alolan Sandshrew<br>Alolan Vulpix<br>Eevee<br>Galarian Darumaka<br>Crabrawler | Get a call from Bird Keeper Jose on Route 27<br>Show an Alolan Vulpix to Bill's grandpa on Route 25<br>Held by wild Bergmite _(5% chance)_ |
+| HEART STONE | Kadabra<br>Machoke<br>Graveler<br>Alolan Graveler<br>Haunter<br>Boldore<br>Gurdurr<br>Phantump<br>Pumpkaboo | Get a call from Pokéfan Beverly in the National Park<br>The studio on 5F of the Goldenrod Radio Tower<br>From the shop on 4F of the Celadon Dept. Store |
+| ICE STONE | Alolan Sandshrew<br>Alolan Vulpix<br>Eevee<br>Galarian Darumaka<br>Crabrawler | On the Mahogany side of Ice Path B2F<br>Get a call from Bird Keeper Jose on Route 27<br>Show an Alolan Vulpix to Bill's grandpa on Route 25<br>Held by wild Bergmite _(5% chance)_ |
 | KANTO COIN<br>ALOLA COIN<br>GALAR COIN | Meowsy | From a gentleman in the Azalea Pokémon Center |
 | KING'S ROCK | Slowpoke | From a man in Slowpoke Well B2F<br>Held by wild Slowpoke, Slowbro, and Hariyama _(5% chance)_ |
 | LEAF STONE | Gloom<br>Weepinbell<br>Exeggcute<br>Eevee<br>Nuzleaf | Get a call from Picnicker Gina on Route 34<br>Show an Oddish to Bill's grandpa on Route 25 |
