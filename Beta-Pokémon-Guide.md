@@ -1,3 +1,10 @@
+A total of 21 Pokémon from the development of Gold and Silver have been included in this game. These include new Pokémon, two baby forms and one evolution for generation I Pokémon, and several beta designs for official Pokémon, which have been implemented as regional forms.
+
+I've taken some liberties with the types, stats, movesets, and evolution methods of these Pokémon compared to what was leaked from the development of Gold and Silver, but in most cases I've tried to maintain much of the original design while making them fit with the rest of the modern Pokédex.
+
+For players who want to catch them all, a list can be found below of all of the beta Pokémon currently available in the game and how to obtain them.
+
+# List of Beta Pokémon
 | Name | Type | How to Obtain |
 | :--- | :--- | :--- |
 | Teddiursa Beta Form | Fire | Long grass on Route 38, morning and daytime |
