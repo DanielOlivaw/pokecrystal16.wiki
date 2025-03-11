@@ -1,90 +1,36 @@
 WIP
 
 # Evolution Item Locations
-* DAWN STONE
-    * Whirl Islands B2F
-    * From the shop on 4F of the Celadon Dept. Store
-* DUBIOUS DISC
-    * Mt. Silver cave
-* DUSK STONE
-    * On the Blackthorn side of Dark Cave
-    * From the shop on 4F of the Celadon Dept. Store
-* ELECTIRIZER
-    * Route 4
-    * Held by wild Electabuzz (5% chance)
-* FIRE STONE
-    * Get a call from Schoolboy Alan on Route 36
-    * Show a Growlithe to Bill's grandpa on Route 25
-* GALAR CUFF
-    * Not yet implemented
-* GALAR WREATH
-    * Not yet implemented
-* HEART STONE
-    * Get a call from Pokéfan Beverly in the National Park
-    * Whirl Islands B1F
-    * The studio on 5F of the Goldenrod Radio Tower
-    * From the shop on 4F of the Celadon Dept. Store
-* ICE STONE
-    * Get a call from Bird Keeper Jose on Route 27
-    * Show an Alolan Vulpix to Bill's grandpa on Route 25
-    * Held by wild Bergmite (5% chance)
-* KANTO COIN, ALOLA COIN, and GALAR COIN
-    * From a gentleman in the Azalea Pokémon Center
-* KING'S ROCK
-    * From a man in Slowpoke Well B2F
-    * Held by wild Slowpoke, Slowbro, and Hariyama (5% chance)
-* LEAF STONE
-    * Get a call from Picnicker Gina on Route 34
-    * Show an Oddish to Bill's grandpa on Route 25
-* MAGMARIZER
-    * Held by wild Magmar (5% chance)
-* METAL COAT
-    * From the lost girl's grandpa on the S.S. Aqua
-    * Held by the Magneton received in a trade in the Kanto Power Plant
-    * Held by wild Magnemite, Magneton, Molancora, Angore, Skarmory, Steelix, and Bronzor (5% chance)
-* MOON STONE
-    * On the west side of Tohjo Falls
-    * Monday nights in Mt. Moon Square
-    * Purchased by Mom if saving money
-    * Held by wild Clefairy, Jigglypuff, and Lunatone (5% chance)
-* OVAL STONE
-    * Rock Tunnel 1F
-* PEAT BLOCK
-    * Not yet implemented
-* PROTECTOR
-    * Not yet implemented
-* RAZOR CLAW
-    * Seafoam Islands B1F
-* RAZOR FANG
-    * On Route 20, outside the Seafoam Islands (hidden)
-    * Viridian Forest
-    * Held by wild Gligar, Wolfrost, Warwolf, Carvanha, and Sharpedo (5% chance)
-* REAPER CLOTH
-    * Mt. Silver exterior
-* SEA SCALE
-    * Mt. Mortar 2F
-    * In a treasure room in the Ruins of Alph
-    * On Route 20, outside the Seafoam Islands (hidden)
-    * Held by wild Horsea, Seadra, Dratini, and Dragonair (5% chance)
-* SHINY STONE
-    * Mt. Mortar 2F
-    * From the shop on 4F of the Celadon Dept. Store
-    * Held by wild Sableye and Boldore (5% chance)
-* SPELL TAG
-    * From Santos in Blackthorn City on a Saturday
-    * Held by wild Gastly, Haunter, Misdreavus, Duskull, Yamask, and Sandygast (5% chance)
-* SUN STONE
-    * In a treasure room in the Ruins of Alph
-    * First prize for winning the bug catching contest
-    * Held by wild Solrock (5% chance)
-* THUNDERSTONE
-    * Get a call from Lass Dana on Route 38
-    * Show a Pichu to Bill's grandpa on Route 25
-* WATER STONE
-    * Get a call from Fisher Tully on Route 42
-    * Show a Staryu to Bill's grandpa on Route 25
-* UPGRADE
-    * From an officer in Silph Co.
+| Item | Used to Evolve | Locations |
+| :--- | :--- | :--- |
+| DAWN STONE | Kirlia<br>Snorunt | Whirl Islands B2F<br>From the shop on 4F of the Celadon Dept. Store |
+| DUBIOUS DISC | Porygon2 | Mt. Silver cave |
+| DUSK STONE | Murkrow<br>Misdreavus<br>Lampent | On the Blackthorn side of Dark Cave<br>From the shop on 4F of the Celadon Dept. Store |
+| ELECTIRIZER | Electabuzz | Route 4<br>Held by wild Electabuzz _(5% chance)_ |
+| FIRE STONE | Vulpix<br>Growlithe<br>Hisuian Growlithe<br>Eevee | Get a call from Schoolboy Alan on Route 36<br>Show a Growlithe to Bill's grandpa on Route 25 |
+| GALAR CUFF | Galarian Slowpoke | _Not yet implemented_ |
+| GALAR WREATH | Galarian Slowpoke | _Not yet implemented_ |
+| HEART STONE | Kadabra<br>Machoke<br>Graveler<br>Alolan Graveler<br>Haunter<br>Boldore<br>Gurdurr<br>Phantump<br>Pumpkaboo | Get a call from Pokéfan Beverly in the National Park<br>Whirl Islands B1F<br>The studio on 5F of the Goldenrod Radio Tower<br>From the shop on 4F of the Celadon Dept. Store |
+| ICE STONE | Alolan Sandshrew<br>Alolan Vulpix<br>Eevee<br>Galarian Darumaka<br>Crabrawler | Get a call from Bird Keeper Jose on Route 27<br>Show an Alolan Vulpix to Bill's grandpa on Route 25<br>Held by wild Bergmite _(5% chance)_ |
+| KANTO COIN<br>ALOLA COIN<br>GALAR COIN | Meowsy | From a gentleman in the Azalea Pokémon Center |
+| KING'S ROCK | Slowpoke | From a man in Slowpoke Well B2F<br>Held by wild Slowpoke, Slowbro, and Hariyama _(5% chance)_ |
+| LEAF STONE | Gloom<br>Weepinbell<br>Exeggcute<br>Eevee<br>Nuzleaf | Get a call from Picnicker Gina on Route 34<br>Show an Oddish to Bill's grandpa on Route 25 |
+| MAGMARIZER | Magmar | Held by wild Magmar _(5% chance)_ |
+| METAL COAT | Onix<br>Scyther | From the lost girl's grandpa on the S.S. Aqua<br>Held by the Magneton received in a trade in the Kanto Power Plant<br>Held by wild Magnemite, Magneton, Molancora, Angore, Skarmory, Steelix, and Bronzor _(5% chance)_ |
+| MOON STONE | Nidorina<br>Nidorino<br>Clefairy<br>Jigglypuff<br>Skitty<br>Munna | On the west side of Tohjo Falls<br>Monday nights in Mt. Moon Square<br>Purchased by Mom if saving money<br>Held by wild Clefairy, Jigglypuff, and Lunatone _(5% chance)_ |
+| OVAL STONE | Happiny | Rock Tunnel 1F |
+| PEAT BLOCK | Ursaring | _Not yet implemented_ |
+| PROTECTOR | Rhydon | _Not yet implemented_ |
+| RAZOR CLAW | Sneasel | Seafoam Islands B1F |
+| RAZOR FANG | Gligar<br>Clamperl | On Route 20, outside the Seafoam Islands _(hidden)_<br>Viridian Forest<br>Held by wild Gligar, Wolfrost, Warwolf, Carvanha, and Sharpedo _(5% chance)_ |
+| REAPER CLOTH | Dusclops | Mt. Silver exterior |
+| SEA SCALE | Seadra<br>Feebas<br>Clamperl | Mt. Mortar 2F<br>In a treasure room in the Ruins of Alph<br>On Route 20, outside the Seafoam Islands _(hidden)_<br>Held by wild Horsea, Seadra, Dratini, and Dragonair _(5% chance)_ |
+| SHINY STONE | Togetic<br>Roselia<br>Floette | Mt. Mortar 2F<br>From the shop on 4F of the Celadon Dept. Store<br>Held by wild Sableye and Boldore _(5% chance)_ |
+| SPELL TAG | Kurstraw | From Santos in Blackthorn City on a Saturday<br>Held by wild Gastly, Haunter, Misdreavus, Duskull, Yamask, and Sandygast _(5% chance)_ |
+| SUN STONE | Gloom<br>Sunkern<br>Cottonee<br>Helioptile | In a treasure room in the Ruins of Alph<br>First prize for winning the bug catching contest<br>Held by wild Solrock _(5% chance)_ |
+| THUNDERSTONE | Pikachu<br>Magneton<br>Eevee<br>Nosepass<br>Eelektrik<br>Charjabug<br>Tadbulb | Get a call from Lass Dana on Route 38<br>Show a Pichu to Bill's grandpa on Route 25 |
+| WATER STONE | Shellder<br>Staryu<br>Eevee<br>Lombre | Get a call from Fisher Tully on Route 42<br>Show a Staryu to Bill's grandpa on Route 25 |
+| UPGRADE | Porygon | From an officer in Silph Co.
 
 # List of Pokémon Evolutions
 ## Generation I
