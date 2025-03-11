@@ -181,22 +181,15 @@ WIP
 | Kabuto |  Evolves at level 40 |
 
 ## Gold/Silver Beta
-* Tangel
-    * Evolves at level 18
-* Molancora
-    * Evolves at level 38
-* Meowsy
-    * Evolves when given a KANTO COIN
-    * Evolves when given an ALOLA COIN
-    * Evolves when given a GALAR COIN
-* Moibelle
-    * Evolves at level 28
-* Tyker
-    * Evolves at level 35
-* Kurstraw
-    * Evolves when leveled up at night while holding a SPELL TAG
-* Wolfrost
-    * Evolves at night at level 35
+| Name | Method |
+| :--- | :--- |
+| Tangel | Evolves at level 18 |
+| Molancora | Evolves at level 38 |
+| Meowsy |  Evolves when given a KANTO COIN<br>Evolves when given an ALOLA COIN<br>Evolves when given a GALAR COIN |
+| Moibelle |  Evolves at level 28 |
+| Tyker |  Evolves at level 35 |
+| Kurstraw |  Evolves when leveled up at night while holding a SPELL TAG |
+| Wolfrost |  Evolves at night at level 35 |
 
 ## Generation II
 * Chikorita
