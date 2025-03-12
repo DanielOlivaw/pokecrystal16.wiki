@@ -138,295 +138,200 @@ WIP
 | Wolfrost |  Evolves at night at level 35 |
 
 ## Generation II
-* Chikorita
-    * Evolves at level 16
-* Bayleef
-    * Evolves at level 32
-* Cyndaquil
-    * Evolves at level 14
-* Quilava
-    * Evolves at level 36
-    * The region where Quilava evolves seems to affect its final form...
-* Totodile
-    * Evolves at level 18
-* Croconaw
-    * Evolves at level 30
-* Sentret
-    * Evolves at level 15
-* Hoothoot
-    * Evolves at level 20
-* Ledyba
-    * Evolves at level 18
-* Spinarak
-    * Evolves at level 22
-* Chinchou
-    * Evolves at level 27
-* Pichu
-    * Evolves when leveled up with high happiness
-* Cleffa
-    * Evolves when leveled up with high happiness
-* Igglybuff
-    * Evolves when leveled up with high happiness
-* Togepi
-    * Evolves when leveled up with high happiness
-* Togetic
-    * Evolves when given a SHINY STONE
-* Natu
-    * Evolves at level 25
-* Mareep
-    * Evolves at level 15
-* Flaaffy
-    * Evolves at level 30
-* Marill
-    * Evolves at level 18
-* Beta Marill
-    * Evolves at level 18
-* Hoppip
-    * Evolves at level 18
-* Beta Hoppip
-    * Evolves at level 18
-* Skiploom
-    * Evolves at level 27
-* Beta Skiploom
-    * Evolves when leveled up with high happiness
-* Sunkern
-    * Evolves when given a SUN STONE
-* Yanma
-    * Evolves when leveled up while knowing the move ANCIENTPOWER
-* Wooper
-    * Evolves at level 20
-* Paldean Wooper
-    * Evolves at level 20
-* Murkrow
-    * Evolves when given a DUSK STONE
-* Misdreavus
-    * Evolves when given a DUSK STONE
-* Girafarig
-    * Evolves when leveled up while knowing the move TWIN BEAM
-* Pineco
-    * Evolves at level 31
-* Gligar
-    * Evolves when leveled up at night while holding a RAZOR FANG
-* Snubbull
-    * Evolves at level 23
-* Hisuian Qwilfish
-    * Evolves when leveled up while knowing the move BARB BARRAGE
-* Sneasel
-    * Evolves when leveled up at night while holding a RAZOR CLAW
-* Teddiursa
-    * Evolves at level 30
-* Beta Teddiursa
-    * Evolves when given a FIRE STONE
-* Ursaring
-    * Evolves when leveled up at night while holding a PEAT BLOCK
-* Slugma
-    * Evolves at level 38
-* Swinub
-    * Evolves at level 33
-* Piloswine
-    * Evolves when leveled up while knowing the move ANCIENTPOWER
-* Galarian Corsola
-    * Evolves at level 38
-* Remoraid
-    * Evolves at level 25
-    * The region where Remoraid evolves seems to affect its final form...
-* Houndour
-    * Evolves at level 24
-* Phanpy
-    * Evolves at level 25
-* Porygon2
-    * Evolves when leveled up while holding a DUBIOUS DISC
-* Stantler
-    * Evolves when leveled up while knowing the move ZEN HEADBUTT
-* Elekid
-    * Evolves at level 30
-* Magby
-    * Evolves at level 30
-* Larvitar
-    * Evolves at level 30
-* Pupitar
-    * Evolves at level 55
+| Name | Method |
+| :--- | :--- |
+| Chikorita | Evolves at level 16 |
+| Bayleef | Evolves at level 32 |
+| Cyndaquil | Evolves at level 14 |
+| Quilava | Evolves at level 36<br>_The region where Quilava evolves seems to affect its final form..._ |
+| Totodile | Evolves at level 18 |
+| Croconaw | Evolves at level 30 |
+| Sentret | Evolves at level 15 |
+| Hoothoot | Evolves at level 20 |
+| Ledyba | Evolves at level 18 |
+| Spinarak | Evolves at level 22 |
+| Chinchou | Evolves at level 27 |
+| Pichu | Evolves when leveled up with high happiness |
+| Cleffa | Evolves when leveled up with high happiness |
+| Igglybuff | Evolves when leveled up with high happiness |
+| Togepi | Evolves when leveled up with high happiness |
+| Togetic | Evolves when given a SHINY STONE |
+| Natu | Evolves at level 25 |
+| Mareep | Evolves at level 15 |
+| Flaaffy | Evolves at level 30 |
+| Marill | Evolves at level 18 |
+| Beta Marill | Evolves at level 18 |
+| Hoppip | Evolves at level 18 |
+| Beta Hoppip | Evolves at level 18 |
+| Skiploom | Evolves at level 27 |
+| Beta Skiploom | Evolves when leveled up with high happiness |
+| Sunkern | Evolves when given a SUN STONE |
+| Yanma | Evolves when leveled up while knowing the move ANCIENTPOWER |
+| Wooper | Evolves at level 20 |
+| Paldean Wooper | Evolves at level 20 |
+| Murkrow | Evolves when given a DUSK STONE |
+| Misdreavus | Evolves when given a DUSK STONE |
+| Girafarig | Evolves when leveled up while knowing the move TWIN BEAM |
+| Pineco | Evolves at level 31 |
+| Gligar | Evolves when leveled up at night while holding a RAZOR FANG |
+| Snubbull | Evolves at level 23 |
+| Hisuian Qwilfish | Evolves when leveled up while knowing the move BARB BARRAGE |
+| Sneasel | Evolves when leveled up at night while holding a RAZOR CLAW |
+| Teddiursa | Evolves at level 30 |
+| Beta Teddiursa | Evolves when given a FIRE STONE |
+| Ursaring | Evolves when leveled up at night while holding a PEAT BLOCK |
+| Slugma | Evolves at level 38 |
+| Swinub | Evolves at level 33 |
+| Piloswine | Evolves when leveled up while knowing the move ANCIENTPOWER |
+| Galarian Corsola | Evolves at level 38 |
+| Remoraid | Evolves at level 25<br>_The region where Remoraid evolves seems to affect its final form..._ |
+| Houndour | Evolves at level 24 |
+| Phanpy | Evolves at level 25 |
+| Porygon2 | Evolves when leveled up while holding a DUBIOUS DISC |
+| Stantler | Evolves when leveled up while knowing the move ZEN HEADBUTT |
+| Elekid | Evolves at level 30 |
+| Magby | Evolves at level 30 |
+| Larvitar | Evolves at level 30 |
+| Pupitar | Evolves at level 55 |
 
 ## Generation III
-* Treecko
-    * Evolves at level 16
-* Grovyle
-    * Evolves at level 36
-* Torchic
-    * Evolves at level 16
-* Combusken
-    * Evolves at level 36
-* Mudkip
-    * Evolves at level 16
-* Marshtomp
-    * Evolves at level 36
-* Zigzagoon
-    * Evolves at level 20
-* Galarian Zigzagoon
-    * Evolves at level 20
-* Galarian Linoone
-    * Evolves at night at level 35
-* Lotad
-    * Evolves at level 14
-* Lombre
-    * Evolves when given a WATER STONE
-* Seedot
-    * Evolves at level 14
-* Nuzleaf
-    * Evolves when given a LEAF STONE
-* Taillow
-    * Evolves at level 22
-* Wingull
-    * Evolves at level 25
-* Ralts
-    * Evolves at level 20
-* Kirlia
-    * Evolves at level 30
-    * Evolves when given a DAWN STONE (male only)
-* Surskit
-    * Evolves at level 22
-* Shroomish
-    * Evolves at level 23
-* Whismur
-    * Evolves at level 20
-* Loudred
-    * Evolves at level 40
-* Makuhita
-    * Evolves at level 24
-* Azurill
-    * Evolves when leveled up with high happiness
-    * The region where Azurill evolves seems to affect its final form...
-* Nosepass
-    * Evolves when given a THUNDERSTONE
-* Skitty
-    * Evolves when given a MOON STONE
-* Aron
-    * Evolves at level 32
-* Lairon
-    * Evolves at level 42
-* Meditite
-    * Evolves at level 37
-* Roselia
-    * Evolves when given a SHINY STONE
-* Gulpin
-    * Evolves at level 26
-* Carvanha
-    * Evolves at level 30
-* Wailmer
-    * Evolves at level 40
-* Numel
-    * Evolves at level 33
-* Trapinch
-    * Evolves at level 35
-* Vibrava
-    * Evolves at level 45
-* Swablu
-    * Evolves at level 35
-* Barboach
-    * Evolves at level 30
-* Corphish
-    * Evolves at level 30
-* Baltoy
-    * Evolves at level 36
-* Lileep
-    * Evolves at level 40
-* Anorith
-    * Evolves at level 40
-* Feebas
-    * Evolves when leveled up while holding a SEA SCALE
-* Duskull
-    * Evolves at level 36
-* Dusclops
-    * Evolves when leveled up while holding a REAPER CLOTH
-* Wynaut
-    * Evolves at level 15
-* Snorunt
-    * Evolves at level 42
-    * Evolves when given a DAWN STONE (female only)
-* Spheal
-    * Evolves at level 32
-* Sealeo
-    * Evolves at level 44
-* Clamperl
-    * Evolves when leveled up while holding a RAZOR FANG
-    * Evolves when leveled up while holding a SEA SCALE
-* Bagon
-    * Evolves at level 30
-* Shelgon
-    * Evolves at level 50
+| Name | Method |
+| :--- | :--- |
+| Treecko | Evolves at level 16 |
+| Grovyle | Evolves at level 36 |
+| Torchic | Evolves at level 16 |
+| Combusken | Evolves at level 36 |
+| Mudkip | Evolves at level 16 |
+| Marshtomp | Evolves at level 36 |
+| Zigzagoon | Evolves at level 20 |
+| Galarian Zigzagoon | Evolves at level 20 |
+| Galarian Linoone | Evolves at night at level 35 |
+| Lotad | Evolves at level 14 |
+| Lombre | Evolves when given a WATER STONE |
+| Seedot | Evolves at level 14 |
+| Nuzleaf | Evolves when given a LEAF STONE |
+| Taillow | Evolves at level 22 |
+| Wingull | Evolves at level 25 |
+| Ralts | Evolves at level 20 |
+| Kirlia | Evolves at level 30<br>Evolves when given a DAWN STONE (male only) |
+| Surskit | Evolves at level 22 |
+| Shroomish | Evolves at level 23 |
+| Whismur | Evolves at level 20 |
+| Loudred | Evolves at level 40 |
+| Makuhita | Evolves at level 24 |
+| Azurill | Evolves when leveled up with high happiness<br>_The region where Azurill evolves seems to affect its final form..._ |
+| Nosepass | Evolves when given a THUNDERSTONE |
+| Skitty | Evolves when given a MOON STONE |
+| Aron | Evolves at level 32 |
+| Lairon | Evolves at level 42 |
+| Meditite | Evolves at level 37 |
+| Roselia | Evolves when given a SHINY STONE |
+| Gulpin | Evolves at level 26 |
+| Carvanha | Evolves at level 30 |
+| Wailmer | Evolves at level 40 |
+| Numel | Evolves at level 33 |
+| Trapinch | Evolves at level 35 |
+| Vibrava | Evolves at level 45 |
+| Swablu | Evolves at level 35 |
+| Barboach | Evolves at level 30 |
+| Corphish | Evolves at level 30 |
+| Baltoy | Evolves at level 36 |
+| Lileep | Evolves at level 40 |
+| Anorith | Evolves at level 40 |
+| Feebas | Evolves when leveled up while holding a SEA SCALE |
+| Duskull | Evolves at level 36 |
+| Dusclops | Evolves when leveled up while holding a REAPER CLOTH |
+| Wynaut | Evolves at level 15 |
+| Snorunt | Evolves at level 42<br>Evolves when given a DAWN STONE (female only) |
+| Spheal | Evolves at level 32 |
+| Sealeo | Evolves at level 44 |
+| Clamperl | Evolves when leveled up while holding a RAZOR FANG<br>Evolves when leveled up while holding a SEA SCALE |
+| Bagon | Evolves at level 30 |
+| Shelgon | Evolves at level 50 |
 
 ## Generation IV
-* Turtwig
-    * Evolves at level 18
-* Grotle
-    * Evolves at level 32
-* Chimchar
-    * Evolves at level 14
-* Monferno
-    * Evolves at level 36
-* Piplup
-    * Evolves at level 16
-* Prinplup
-    * Evolves at level 36
-* Starly
-    * Evolves at level 14
-* Staravia
-    * Evolves at level 34
-* Bidoof
-    * Evolves at level 15
-* Shinx
-    * Evolves at level 15
-* Luxio
-    * Evolves at level 30
-* Budew
-    * Evolves when leveled up in daytime with high happiness
-* Cranidos
-    * Evolves at level 30
-* Shieldon
-    * Evolves at level 30
-* Burmy
-    * Evolves at level 20
-* Combee
-    * Evolves at level 21 (female only)
-* Buizel
-    * Evolves at level 26
-* Shellos
-    * Evolves at level 30
-* Drifloon
-    * Evolves at level 28
-* Buneary
-    * Evolves when leveled up with high happiness
-* Glameow
-    * Evolves at level 38
-* Chingling
-    * Evolves when leveled up at night with high happiness
-* Stunky
-    * Evolves at level 34
-* Bronzor
-    * Evolves at level 33
-* Bonsly
-    * Evolves when leveled up while knowing the move MIMIC
-* Mime Jr.
-    * Evolves when leveled up while knowing the move MIMIC
-* Happiny
-    * Evolves when leveled up in daytime while holding an OVAL STONE
-* Gible
-    * Evolves at level 24
-* Gabite
-    * Evolves at level 48
-* Munchlax
-    * Evolves when leveled up with high happiness
-* Riolu
-    * Evolves when leveled up in daytime with high happiness
-* Hippopotas
-    * Evolves at level 34
-* Skorupi
-    * Evolves at level 40
-* Croagunk
-    * Evolves at level 37
-* Finneon
-    * Evolves at level 31
-* Mantyke
-    * Evolves when leveled up with Remoraid in the party
-* Snover
-    * Evolves at level 40
+| Name | Method |
+| :--- | :--- |
+| Turtwig | Evolves at level 18 |
+| Grotle | Evolves at level 32 |
+| Chimchar | Evolves at level 14 |
+| Monferno | Evolves at level 36 |
+| Piplup | Evolves at level 16 |
+| Prinplup | Evolves at level 36 |
+| Starly | Evolves at level 14 |
+| Staravia | Evolves at level 34 |
+| Bidoof | Evolves at level 15 |
+| Shinx | Evolves at level 15 |
+| Luxio | Evolves at level 30 |
+| Budew | Evolves when leveled up in daytime with high happiness |
+| Cranidos | Evolves at level 30 |
+| Shieldon | Evolves at level 30 |
+| Burmy | Evolves at level 20 |
+| Combee | Evolves at level 21 (female only) |
+| Buizel | Evolves at level 26 |
+| Shellos | Evolves at level 30 |
+| Drifloon | Evolves at level 28 |
+| Buneary | Evolves when leveled up with high happiness |
+| Glameow | Evolves at level 38 |
+| Chingling | Evolves when leveled up at night with high happiness |
+| Stunky | Evolves at level 34 |
+| Bronzor | Evolves at level 33 |
+| Bonsly | Evolves when leveled up while knowing the move MIMIC |
+| Mime Jr. | Evolves when leveled up while knowing the move MIMIC |
+| Happiny | Evolves when leveled up in daytime while holding an OVAL STONE |
+| Gible | Evolves at level 24 |
+| Gabite | Evolves at level 48 |
+| Munchlax | Evolves when leveled up with high happiness |
+| Riolu | Evolves when leveled up in daytime with high happiness |
+| Hippopotas | Evolves at level 34 |
+| Skorupi | Evolves at level 40 |
+| Croagunk | Evolves at level 37 |
+| Finneon | Evolves at level 31 |
+| Mantyke | Evolves when leveled up with Remoraid in the party |
+| Snover | Evolves at level 40 |
+
+## Generation V
+| Name | Method |
+| :--- | :--- |
+| Snivy | Evolves at level 17 |
+| Servine | Evolves at level 36 |
+| Tepig | Evolves at level 17 |
+| Pignite | Evolves at level 36 |
+| Oshawott | Evolves at level 17 |
+| Dewott | Evolves at level 36 |
+| Purrloin | Evolves at level 20 |
+| Munna | Evolves when given a MOON STONE |
+| Roggenrola | Evolves at level 25 |
+| Boldore | Evolves when given a HEART STONE |
+| Woobat | Evolves when leveled up with high happiness |
+| Timburr | Evolves at level 25 |
+| Gurdurr | Evolves when given a HEART STONE |
+| Venipede | Evolves at level 22 |
+| Whirlipede | Evolves at level 30 |
+| Cottonee | Evolves when given a SUN STONE |
+| White-Striped Basculin | Evolves at level 45 |
+| Sandile | Evolves at level 29 |
+| Krokorok | Evolves at level 40 |
+| Darumaka | Evolves at level 35 |
+| Galarian Darumaka | Evolves when given an ICE STONE |
+| Dwebble | Evolves at level 34 |
+| Scraggy | Evolves at level 39 |
+| Galarian Yamask | Evolves at level 34 |
+| Tirtouga | Evolves at level 37 |
+| Zorua | Evolves at level 30 |
+| Solosis | Evolves at level 32 |
+| Duosion | Evolves at level 41 |
+| Deerling | Evolves at level 34 |
+| Frillish | Evolves at level 40 |
+| Joltik | Evolves at level 36 |
+| Ferroseed | Evolves at level 40 |
+| Tynamo | Evolves at level 39 |
+| Eelektrik | Evolves when given a THUNDERSTONE |
+| Elgyem | Evolves at level 42 |
+| Litwick | Evolves at level 41 |
+| Lampent | Evolves when given a DUSK STONE |
+| Axew | Evolves at level 38 |
+| Fraxure | Evolves at level 48 |
+| Cubchoo | Evolves at level 37 |
+| Mienfoo | Evolves at level 50 |
+| Vullaby | Evolves at level 54 |
