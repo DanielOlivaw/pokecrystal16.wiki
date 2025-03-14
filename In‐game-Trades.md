@@ -11,7 +11,7 @@
 | Cianwood City | Farfetch'd | Galarian Farfetch'd |
 | Mahogany Town | Beta Teddiursa | Teddiursa |
 | Blackthorn City | Dragonair | Rhyhorn |
-| Pewter City | Haunter | Pinsir |
+| Celadon City | Ponyta | Galarian Ponyta |
 | Kanto Power Plant | Dugtrio | Magneton |
 | Route 14 | Chansey | Aerodactyl |
-| Celadon City | Ponyta | Galarian Ponyta |
+| Pewter City | Haunter | Pinsir |
