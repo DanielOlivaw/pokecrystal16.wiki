@@ -7,3 +7,4 @@
 * [Moves](https://github.com/DanielOlivaw/pokecrystal16/wiki/Moves)
 * [Evolution](https://github.com/DanielOlivaw/pokecrystal16/wiki/Evolution-Guide)
 * [Gyms](https://github.com/DanielOlivaw/pokecrystal16/wiki/Gyms)
+* [In-game Trades](https://github.com/DanielOlivaw/pokecrystal16/wiki/In%E2%80%90game-Trades)
