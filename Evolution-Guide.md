@@ -1,8 +1,8 @@
-WIP
-
 # Evolution Item Locations
 | Item | Used to Evolve | Locations |
 | :--- | :--- | :--- |
+| BERRY SWEET | Milcery | From the Mahogany souvenir shop |
+| CRACKED POT | Sinistea | From the bargain shop in the Goldenrod Underground on Monday mornings |
 | DAWN STONE | Kirlia<br>Snorunt | Whirl Islands B2F<br>From the shop on 4F of the Celadon Dept. Store |
 | DUBIOUS DISC | Porygon2 | Mt. Silver cave |
 | DUSK STONE | Murkrow<br>Misdreavus<br>Lampent | On the Blackthorn side of Dark Cave<br>From the shop on 4F of the Celadon Dept. Store |
@@ -24,10 +24,12 @@ WIP
 | RAZOR CLAW | Sneasel | Seafoam Islands B1F |
 | RAZOR FANG | Gligar<br>Clamperl | On Route 20, outside the Seafoam Islands _(hidden)_<br>Viridian Forest<br>Held by wild Gligar, Wolfrost, Warwolf, Carvanha, and Sharpedo _(5% chance)_ |
 | REAPER CLOTH | Dusclops | Mt. Silver exterior |
+| SACHET | Spritzee | From the Mahogany souvenir shop |
 | SEA SCALE | Seadra<br>Feebas<br>Clamperl | Mt. Mortar 2F<br>In a treasure room in the Ruins of Alph<br>On Route 20, outside the Seafoam Islands _(hidden)_<br>Held by wild Horsea, Seadra, Dratini, and Dragonair _(5% chance)_ |
 | SHINY STONE | Togetic<br>Roselia<br>Floette | Mt. Mortar 2F<br>From the shop on 4F of the Celadon Dept. Store<br>Held by wild Sableye and Boldore _(5% chance)_ |
 | SPELL TAG | Kurstraw | From Santos in Blackthorn City on a Saturday<br>Held by wild Gastly, Haunter, Misdreavus, Duskull, Yamask, and Sandygast _(5% chance)_ |
 | SUN STONE | Gloom<br>Sunkern<br>Cottonee<br>Helioptile | In a treasure room in the Ruins of Alph<br>First prize for winning the bug catching contest<br>Held by wild Solrock _(5% chance)_ |
+| SWEET APPLE<br>TART APPLE | Applin | From the rooftop sale at the Goldenrod Dept. Store<br>Chance to drop from Headbutt trees after defeating or catching the Pokémon that appears |
 | THUNDERSTONE | Pikachu<br>Magneton<br>Eevee<br>Nosepass<br>Eelektrik<br>Charjabug<br>Tadbulb | Get a call from Lass Dana on Route 38<br>Show a Pichu to Bill's grandpa on Route 25 |
 | WATER STONE | Shellder<br>Staryu<br>Eevee<br>Lombre | Get a call from Fisher Tully on Route 42<br>Show a Staryu to Bill's grandpa on Route 25 |
 | UPGRADE | Porygon | From an officer in Silph Co.
@@ -121,7 +123,7 @@ WIP
 | Electabuzz |  Evolves when leveled up while holding an ELECTIRIZER |
 | Magmar |  Evolves when leveled up while holding a MAGMARIZER |
 | Magikarp |  Evolves at level 20 |
-| Eevee | Evolves when given a WATER STONE <br>Evolves when given a THUNDERSTONE <br>Evolves when given a FIRE STONE <br>Evolves when given a LEAF STONE <br>Evolves when given an ICE STONE<br>Evolves when leveled up with high happiness while knowing a fairy-type move<br>Evolves when leveled up in daytime with high happiness <br>Evolves when leveled up at night with high happiness  |
+| Eevee | Evolves when given a WATER STONE <br>Evolves when given a THUNDERSTONE <br>Evolves when given a FIRE STONE <br>Evolves when given a LEAF STONE <br>Evolves when given an ICE STONE<br>Evolves when leveled up with high happiness while knowing a fairy-type move<br>Evolves when leveled up in daytime with high happiness <br>Evolves when leveled up at night with high happiness |
 | Porygon |  Evolves when leveled up while holding a UPGRADE |
 | Omanyte |  Evolves at level 40 |
 | Kabuto |  Evolves at level 40 |
@@ -335,3 +337,81 @@ WIP
 | Cubchoo | Evolves at level 37 |
 | Mienfoo | Evolves at level 50 |
 | Vullaby | Evolves at level 54 |
+
+## Generation VI
+| Name | Method |
+| :--- | :--- |
+| Chespin | Evolves at level 16 |
+| Quilladin | Evolves at level 36 |
+| Fennekin | Evolves at level 16 |
+| Braixen | Evolves at level 36 |
+| Froakie | Evolves at level 16 |
+| Frogadier | Evolves at level 36 |
+| Fletchling | Evolves at level 17 |
+| Fletchinder | Evolves at level 35 |
+| Scatterbug | Evolves at level 9 |
+| Spewpa | Evolves at level 12 |
+| Flabebe | Evolves at level 19 |
+| Floette | Evolves when given a SHINY STONE |
+| Skiddo | Evolves at level 32 |
+| Pancham | Evolves at night at level 32 |
+| Spritzee | Evolves when leveled up while holding a SACHET |
+| Inkay | Evolves at level 30 |
+| Binacle | Evolves at level 39 |
+| Skrelp | Evolves at level 48 |
+| Helioptile | Evolves when given a SUN STONE |
+| Tyrunt | Evolves in daytime at level 39 |
+| Amaura | Evolves at night at level 39 |
+| Goomy | Evolves at level 40<br>_The region where Goomy evolves seems to affect its final form..._ |
+| Sliggoo | Evolves at level 50 |
+| Hisuian Sliggoo | Evolves at level 50 |
+| Phantump | Evolves when given a HEART STONE |
+| Pumpkaboo | Evolves when given a HEART STONE |
+| Bergmite | Evolves at level 37 |
+
+## Generation VII
+| Name | Method |
+| :--- | :--- |
+| Rowlet | Evolves at level 17 |
+| Dartrix | Evolves at level 34<br>_The region where Dartrix evolves seems to affect its final form..._ |
+| Yungoos | Evolves in daytime at level 20 |
+| Grubbin | Evolves at level 20 |
+| Charjabug | Evolves when given a THUNDERSTONE |
+| Crabrawler | Evolves when given an ICE STONE |
+| Cutiefly | Evolves at level 25 |
+| Rockruff | Evolves in daytime at level 25<br>Evolves at night at level 25 |
+| Dewpider | Evolves at level 22 |
+| Fomantis | Evolves in daytime at level 34 |
+| Morelull | Evolves at level 24 |
+| Stufful | Evolves at level 27 |
+| Wimpod | Evolves at level 30 |
+| Sandygast | Evolves at level 42 |
+
+## Generation VIII
+| Name | Method |
+| :--- | :--- |
+| Nickit | Evolves at level 18 |
+| Gossifleur | Evolves at level 20 |
+| Chewtle | Evolves at level 22 |
+| Applin | Evolves when given a TART APPLE<br>Evolves when given a SWEET APPLE |
+| Arrokuda | Evolves at level 26 |
+| Sizzlipede | Evolves at level 28 |
+| Clobbopus | Evolves when leveled up while knowing the move OCTOLOCK |
+| Sinistea | Evolves when given a CRACKED POT |
+| Hatenna | Evolves at level 32 |
+| Hattrem | Evolves at level 42 |
+| Milcery | Evolves when leveled up in daytime while holding a BERRY SWEET |
+| Snom | Evolves when leveled up at night with high happiness |
+| Cufant | Evolves at level 34 |
+| Dreepy | Evolves at level 50 |
+| Drakloak | Evolves at level 60 |
+
+## Generation IX
+| Name | Method |
+| :--- | :--- |
+| Fuecoco | Evolves at level 16 |
+| Crocalor | Evolves at level 36 |
+| Fidough | Evolves at level 26 |
+| Tadbulb | Evolves when given a THUNDERSTONE |
+| Wiglett | Evolves at level 26 |
+| Greavard | Evolves at night at level 30 |
