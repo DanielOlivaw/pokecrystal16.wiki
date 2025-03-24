@@ -414,7 +414,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Feebas                     | lakeofdance                     | lakeofdance |
 | Milotic                    | Blue Emerald                    | bloodless |
 | Shuppet                    | Blue Emerald                    | bloodless |
-| Banette                    | Blue Emerald                    | bloodless |
+| Banette                    | Adam Hartman (retro_pokesprites)<br>_Unused Alt: Blue Emerald_                    | bloodless |
 | Duskull                    | Game Freak                      | bloodless |
 | Dusclops                   | Blue Emerald                    | bloodless |
 | Tropius                    | Blue Emerald                    | bloodless |
@@ -457,9 +457,9 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Chimchar                   | Pokekoks                        | Pokekoks  |
 | Monferno                   | Pokekoks                        | Pokekoks  |
 | Infernape                  | Pokekoks                        | Pokekoks  |
-| Piplup                     | Game Freak                      | bloodless |
-| Prinplup                   | bloodless                       | bloodless |
-| Empoleon                   | COMBOY                          | bloodless |
+| Piplup                     | Adam Hartman (retro_pokesprites)<br>_Unused Alt: Game Freak_                      | bloodless |
+| Prinplup                   | Adam Hartman (retro_pokesprites)<br>_Unused Alt: bloodless_                       | bloodless |
+| Empoleon                   | Adam Hartman (retro_pokesprites)<br>_Unused Alt: COMBOY_                          | bloodless |
 | Starly                     | COMBOY                          | bloodless |
 | Staravia                   | bloodless                       | bloodless |
 | Staraptor                  | bloodless                       | bloodless |
@@ -472,8 +472,8 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Roserade                   | bloodless                       | COMBOY    |
 | Cranidos                   | bloodless                       | bloodless |
 | Rampardos                  | bloodless                       | bloodless |
-| Shieldon                   | bloodless                       | bloodless |
-| Bastiodon                  | bloodless                       | bloodless |
+| Shieldon                   | Adam Hartman (retro_pokesprites)<br>_Unused Alt: bloodless_                       | bloodless |
+| Bastiodon                  | Adam Hartman (retro_pokesprites)<br>_Unused Alt: bloodless_                       | bloodless |
 | Burmy                      | bloodless                       | bloodless |
 | Wormadam                   | bloodless                       | bloodless |
 | Mothim                     | bloodless                       | bloodless |
@@ -575,9 +575,9 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Liepard                    | EeVeeEe1999                     | Pokekoks            |
 | Munna                      | Pokekoks                        | Pokekoks            |
 | Musharna                   | G0LD Z!                         | G0LD Z!             |
-| Roggenrola                 | Bummer                          | COMBOY              |
-| Boldore                    | Chris2Balls                     | COMBOY              |
-| Gigalith                   | lakeofdance                     | lakeofdance         |
+| Roggenrola                 | Adam Hartman (retro_pokesprites)<br>_Unused Alt: Bummer_                          | COMBOY              |
+| Boldore                    | Adam Hartman (retro_pokesprites)<br>_Unused Alt: Chris2Balls_                     | COMBOY              |
+| Gigalith                   | Adam Hartman (retro_pokesprites)<br>_Unused Alt: lakeofdance_                     | lakeofdance         |
 | Woobat                     | Gors                            | COMBOY              |
 | Swoobat                    | ubasuteyama                     | COMBOY              |
 | Audino                     | Wisgarus                        | Wisgarus            |
@@ -816,9 +816,9 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Rolycoly                   | EeVeeEe1999, <br>JaceDeane          | leParagon         |
 | Carkol                     | utytft                          | utytft            |
 | Coalossal                  | Menyu                           | utytft            |
-| Applin                     | utytft                          | utytft            |
-| Flapple                    | utytft                          | utytft            |
-| Appletun                   | utytft                          | utytft            |
+| Applin                     | Adam Hartman (retro_pokesprites)<br>_Unused Alt: utytft_                          | utytft            |
+| Flapple                    | Adam Hartman (retro_pokesprites)<br>_Unused Alt: utytft_                          | utytft            |
+| Appletun                   | Adam Hartman (retro_pokesprites)<br>_Unused Alt: utytft_                          | utytft            |
 | Arrokuda                   | QuilChess                       | leParagon         |
 | Baraskewda                 | Menyu                           | Z-nogyroP         |
 | Toxel                      | lakeofdance                     | utytft            |
