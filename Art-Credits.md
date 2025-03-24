@@ -331,7 +331,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Sceptile                   | Blue Emerald                    | bloodless |
 | Torchic                    | Blue Emerald                    | bloodless |
 | Combusken                  | Blue Emerald                    | bloodless |
-| Blaziken                   | Blue Emerald                    | bloodless |
+| Blaziken                   | Adam Hartman (retro_pokesprites)<br>_Unused Alt: Blue Emerald_                    | bloodless |
 | Mudkip                     | Blue Emerald                    | bloodless |
 | Marshtomp                  | Blue Emerald                    | bloodless |
 | Swampert                   | Blue Emerald                    | bloodless |
@@ -347,7 +347,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Seedot                     | Blue Emerald                    | bloodless |
 | Nuzleaf                    | Blue Emerald, <br>COMBOY            | bloodless |
 | Shiftry                    | Blue Emerald                    | COMBOY    |
-| Taillow                    | Blue Emerald                    | bloodless |
+| Taillow                    | Adam Hartman (retro_pokesprites)<br>_Unused Alt: Blue Emerald_                    | bloodless |
 | Swellow                    | Blue Emerald                    | bloodless |
 | Wingull                    | Blue Emerald                    | bloodless |
 | Pelipper                   | Blue Emerald                    | bloodless |
@@ -392,7 +392,7 @@ Note: Some Pokemon listed below are not implemented in the current version of th
 | Grumpig                    | Blue Emerald                    | bloodless |
 | Trapinch                   | Blue Emerald                    | bloodless |
 | Vibrava                    | Blue Emerald                    | bloodless |
-| Flygon                     | Blue Emerald                    | bloodless |
+| Flygon                     | Adam Hartman (retro_pokesprites)<br>_Unused Alt: Blue Emerald_                    | bloodless |
 | Cacnea                     | Blue Emerald                    | bloodless |
 | Cacturne                   | Blue Emerald                    | bloodless |
 | Swablu                     | Blue Emerald                    | bloodless |
