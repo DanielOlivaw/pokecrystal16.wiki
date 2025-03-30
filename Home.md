@@ -9,3 +9,8 @@
 * [Gyms](https://github.com/DanielOlivaw/pokecrystal16/wiki/Gyms)
 * [In-game Trades](https://github.com/DanielOlivaw/pokecrystal16/wiki/In%E2%80%90game-Trades)
 * [Headbutt Tree Updates](https://github.com/DanielOlivaw/pokecrystal16/wiki/Headbutt-Trees)
+
+# Links to Internal Data
+* [Pokémon Data](https://github.com/DanielOlivaw/pokecrystal16/tree/main/data/pokemon), including moveset and evolution data in the evos_attacks files
+* [Wild Encounter Lists](https://github.com/DanielOlivaw/pokecrystal16/tree/main/data/wild)
+* [Pokémon Sprite Collection](https://github.com/DanielOlivaw/pokecrystal16/tree/main/gfx/pokemon)
