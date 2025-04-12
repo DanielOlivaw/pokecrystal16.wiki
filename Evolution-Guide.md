@@ -1,6 +1,7 @@
 # Evolution Item Locations
 | Item | Used to Evolve | Locations |
 | :--- | :--- | :--- |
+| AUGURITE | Scyther | Pewter City<br>Chance to drop when smashing rocks<br>Held by wild Graveler _(5% chance)_ |
 | BERRY SWEET | Milcery | From the Mahogany souvenir shop |
 | CRACKED POT | Sinistea | From the bargain shop in the Goldenrod Underground on Monday mornings |
 | DAWN STONE | Kirlia<br>Snorunt | Whirl Islands B2F<br>From the shop on 4F of the Celadon Dept. Store |
@@ -119,7 +120,7 @@
 | Goldeen |  Evolves at level 33 |
 | Staryu |  Evolves when given a WATER STONE |
 | Galarian Mr. Mime |  Evolves at level 42 |
-| Scyther |  Evolves when leveled up while holding a METAL COAT |
+| Scyther |  Evolves when leveled up while holding a METAL COAT<br>Evolves when leveled up while holding an AUGURITE |
 | Electabuzz |  Evolves when leveled up while holding an ELECTIRIZER |
 | Magmar |  Evolves when leveled up while holding a MAGMARIZER |
 | Magikarp |  Evolves at level 20 |
